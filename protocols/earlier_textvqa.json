@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-18T18:02:01.018089+00:00",
+  "study_id": "v13_local_repair_val_confirmation_s42",
+  "primary_candidate": "coarse_no_cross",
+  "models": [
+    "maa_trained",
+    "maa_official",
+    "vlm_base",
+    "task_only",
+    "full_anchor",
+    "coarse_anchor",
+    "coarse_no_cross"
+  ],
+  "data_manifest_sha256": "f90250e3040d5f3f6d14d04e9d571f99699dca723b040b779fff032fad509f8e",
+  "V11_protocol_sha256": "012aa1a081aa736531715003a7c8fe6986f646bb2774206527f8577a44567c36",
+  "V11_technical_revisions_sha256": "211017e5357cad4821d539ddb9797f3aa75c8c396465d8f82c84598794a5ebaf",
+  "plan_sha256": "7ce1d8197553b5bb49b612d204d996dbb052211e240179041515cbfbb97377fb",
+  "generation_limit": 4500,
+  "seconds": 28800,
+  "weights_rule": "all fixed V11 final checkpoints sealed before any official-val prediction",
+  "activation": "local candidate selected on completed old probe; all seven models fixed before unopened validation",
+  "metric": "original TextVQA ten-answer soft score; no external OCR text",
+  "candidate_selected_after_V11_development": true,
+  "original_V12_gate_preserved": true,
+  "V12_declined_record_sha256": "6ce1698dabf08602f1e0ed5b7f4e45fe9c64a35eecc98cb9412c6fcbd5f567ef",
+  "sources": {
+    "scripts/research_confirm_local_repair.py": "e9e666df08b2abffb0497400dac682c39fa34855e9583ce0a2917df171b66917",
+    "scripts/research_spatial_evidence_repair.py": "8533f1cad34b2475722960281889158301d07222c4bb420f24b3534dad279f58",
+    "maa/spatial_evidence_repair.py": "f88ae464789ace4d742f135fbed8f9d672ca98be0eaf15667346fb7bc63b19ca",
+    "maa/research_inference.py": "ce652b0892be5ee9292d092b49300ccc70f3fa8622f2188d9433495316f3b6fd",
+    "maa/research_data.py": "92da76ef0d82f95c91b4888d6bfd50ae727d89f248e2a368dd7908207a1ddafc",
+    "maa/task_anchor.py": "f3a7fc08111e811aec6813301f6fca9451e47ed87b5b637471b90540a4985fe8",
+    "maa/checkpoint.py": "01e94370becdcd6b70632aa1afdf62a22ef812c0dccf2c44a18d7391c1c1b16c",
+    "llava/eval/m4c_evaluator.py": "8b49e1033e29d551c0bdd86d9149e2b54370e4cd17e52176ac9061b3521f0774",
+    "scripts/research_textvqa_probe.py": "2dbbf8fdaf837227409cf126132f6e62f772d9ad8a5cbc21a5ea311f0c6f3f7d"
+  }
+}

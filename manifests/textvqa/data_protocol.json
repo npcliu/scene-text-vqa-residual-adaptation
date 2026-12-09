@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-19T11:11:30.190213+00:00",
+  "study_id": "v16_task_supervision_confirmation",
+  "plan_sha256": "fa4bb6c79dc66dcebbabf23ed62a060dacc629215b5bb06b8521916fd6c8b1d3",
+  "official_split": "val",
+  "groups": 400,
+  "candidates": 600,
+  "questions_per_group": 1,
+  "clean_conditions": 400,
+  "noisy_conditions": 800,
+  "annotation_sha256": "4ceb5aadc1a41719d0a3e4dfdf06838bcfee1db569a9a65ee67d31c99893081d",
+  "prior_metadata_sha256": {
+    "/root/autodl-tmp/maa_answer_utility_repair/data/20261017T091504Z_prototype_s42/joint_image_groups.json": "e731639c189f29f57704f08ea4af1081fdde0e8839ef5e83c784cf34461e2183",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/official_gqa_val_confirmation_s42/manifest.json": "9602e5d65f7726b78da27a13cc3818dfca5d68dcf3e28286f5f15cc8a9032c99",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/official_textvqa_val_confirmation_s42/manifest.json": "f90250e3040d5f3f6d14d04e9d571f99699dca723b040b779fff032fad509f8e",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/v10_textvqa_probe_s42/manifest.json": "448ff87b9edcceb903cfc69d3fa27190bce02b87cd97ce4c4044561dce459d17",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/v11_spatial_evidence_repair_s42/manifest.json": "555ca9c3acf7e39459009f2fd522a4c163d817659f745054fcdcc4f48a67c9e3",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/v14_rbench_paper_s42/manifest.json": "db9fc5a47002f26e659e1f7b7d3509b2f4687b05cc9ebf58236f63f2a78500b2",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/v3_paired_repair_pilot_s42/manifest.json": "5ad4e8d7f2580dab0d7274a819b5330efcee89b4b6b9ea82d5b613af7d6edc92",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/v4_semantic_evidence_pilot_s42/manifest.json": "e56f4100a0c93eb15e00e601ae7bb45507dc68cf5d77a9dd988a8fb55777e8bb",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/v5_task_anchor_s42/manifest.json": "288a0b16824db938ec4a3980866180d7a7b44721856528a354188da0e8dacd92",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/v6_evidence_search_s42/manifest.json": "3e47c89d763d2d869451dd10d16ba76702774e3e66d1acddee827a3a1d47553a",
+    "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42/official_textvqa_val_confirmation_s42/candidate_selection.json": "a24a91969bee102d0fced7b7eab97bc434c4c4de77677bfb3103df1431ecb7b6"
+  },
+  "selection_uses_model_outputs": false,
+  "maximum_download_bytes": 402653184,
+  "duplicate_criterion": "exact size+RGB or ahash<=4/aspect1%/thumbnail32 RMS<=8",
+  "base_pretraining_overlap_unknown": true,
+  "sources": {
+    "scripts/research_v16_prepare_confirmation.py": "ec57a9c9e57acfdf0801776d12a2cb73bf6285fe7b38d6e585118b08692f1fa2",
+    "maa/v16_runtime.py": "c221fa1f5433ddd82de8b441a69b640b8a59e2ef825e371517c4db9da76e355c",
+    "maa/research_data.py": "92da76ef0d82f95c91b4888d6bfd50ae727d89f248e2a368dd7908207a1ddafc",
+    "maa/remote_zip.py": "ba2d8bbc44585f73cb24e5767ad253954e96390e2fd9ee1abb159ceedf42cf8c"
+  }
+}

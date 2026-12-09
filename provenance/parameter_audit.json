@@ -1,0 +1,22 @@
+{
+  "full": {
+    "components": {
+      "norm": 2048,
+      "local": 65600,
+      "global_support": 65600,
+      "question": 262144,
+      "spatial": 640,
+      "mix": 4160,
+      "output": 66560
+    },
+    "total": 466752
+  },
+  "bottleneck": {
+    "components": {
+      "norm": 2048,
+      "down": 231650,
+      "up": 232448
+    },
+    "total": 466146
+  }
+}

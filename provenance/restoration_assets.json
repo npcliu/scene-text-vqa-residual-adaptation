@@ -1,0 +1,76 @@
+{
+  "instructir": {
+    "method": "instructir",
+    "strict_checkpoint_load": true,
+    "deterministic_CPU_output": true,
+    "output_size": [
+      80,
+      64
+    ],
+    "parameters": 33333546,
+    "pixel_min": 76,
+    "pixel_max": 183,
+    "weights": "/home/MAA/external/independent_benchmarks_20261022/InstructIR-source/models/im_instructir-7d.pt",
+    "year": 2024,
+    "weight_sha256": "f28d8f0f66ff57449ebe2be52241dfdd53a3dfab1003d63e65493f96ea152fd0",
+    "source_revision": "5959746f21d2eb17c27aec5818536cf24f289138",
+    "additional_asset_sha256": {
+      "external/independent_benchmarks_20261022/InstructIR-source/models/lm_instructir-7d.pt": "b239e5d5dbc811813a90e709f9647dead0e35a96a294a7d6c5263da549016fe6",
+      "external/independent_benchmarks_20261022/TaylorAI/bge-micro-v2/config.json": "86d7047bf568a9263c7020fb4950741b19b1df3de3539385d83d9e3df1e56c5b",
+      "external/independent_benchmarks_20261022/TaylorAI/bge-micro-v2/model.safetensors": "792472b64c3ca1c725e55f6a9d2a58143d4ce6b3ffde05bf55bc8427cb3733c8",
+      "external/independent_benchmarks_20261022/TaylorAI/bge-micro-v2/source_model_metadata.json": "307d01044152686e0d41039416f48f8ce32deb2a799aff79cc68626d9e51fe3d",
+      "external/independent_benchmarks_20261022/TaylorAI/bge-micro-v2/special_tokens_map.json": "cb63d0cbbf45160dc9cd786a257759593b798ae0c72957011016dbc3972df4e4",
+      "external/independent_benchmarks_20261022/TaylorAI/bge-micro-v2/tokenizer.json": "cb374d6bc042c22455946f4e09a89d29882a199fdaf8fb25be00dc8b8857a448",
+      "external/independent_benchmarks_20261022/TaylorAI/bge-micro-v2/tokenizer_config.json": "dd949ead2951e7ea7d28aa67da9c351d09563b424bc9747115f4660a826390ea",
+      "external/independent_benchmarks_20261022/TaylorAI/bge-micro-v2/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  },
+  "ram": {
+    "method": "ram",
+    "strict_checkpoint_load": true,
+    "deterministic_CPU_output": true,
+    "output_size": [
+      80,
+      64
+    ],
+    "parameters": 35376967,
+    "pixel_min": 106,
+    "pixel_max": 146,
+    "weights": "/home/MAA/external/independent_benchmarks_20261022/weights/ram_promptir_finetune.pth",
+    "year": 2024,
+    "weight_sha256": "f5497063955d8a8285b53f5cb39f72e446296e3dc8df363392fbe498c3ac86c8",
+    "source_revision": "41de43cb6a6299d16ff5a0bf58d60913e45ef728"
+  },
+  "adair": {
+    "method": "adair",
+    "strict_checkpoint_load": true,
+    "deterministic_CPU_output": true,
+    "output_size": [
+      80,
+      64
+    ],
+    "parameters": 28784824,
+    "pixel_min": 62,
+    "pixel_max": 205,
+    "weights": "/home/MAA/external/independent_benchmarks_20261022/weights/adair5d.ckpt",
+    "year": 2025,
+    "weight_sha256": "e5b8ea892b68057f7d20265ac92585286362b0512c755fddd46681364d17dcf9",
+    "source_revision": "ccb8b98e49614e07badd0641e5163fa7635c2f02"
+  },
+  "moce_ir_s": {
+    "method": "moce_ir_s",
+    "strict_checkpoint_load": true,
+    "deterministic_CPU_output": true,
+    "output_size": [
+      80,
+      64
+    ],
+    "parameters": 11477752,
+    "pixel_min": 73,
+    "pixel_max": 186,
+    "weights": "/home/MAA/external/independent_benchmarks_20261022/weights/moce_ir_s_aio5.ckpt",
+    "year": 2025,
+    "weight_sha256": "4db44a9b9c24c1bcf2c5bca646685bef60571f512920ebc926ad85107efe13ee",
+    "source_revision": "94203ce86052fbcbfb711e17138b178193284db3"
+  }
+}

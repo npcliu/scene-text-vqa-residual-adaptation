@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-19T12:32:01.354182+00:00",
+  "training_version": "764a32f7c1174abf866b887f9f83752191887672c8186884e18415226174943c",
+  "weights": {
+    "coarse_s43": {
+      "path": "/root/autodl-tmp/maa_answer_utility_repair/runs/20261017T091504Z_prototype_s42/v16_task_supervision_confirmation/coarse_s43_final.pt",
+      "sha256": "13e1f0aca8f2ca8e8c0afcdf5535341d33aef40527e5fb53bcb8d74af7d27f7b"
+    },
+    "coarse_s44": {
+      "path": "/root/autodl-tmp/maa_answer_utility_repair/runs/20261017T091504Z_prototype_s42/v16_task_supervision_confirmation/coarse_s44_final.pt",
+      "sha256": "e470a736b94651381708ca760bcd43c3d1194dd52b29003d5b46c773d7eff90c"
+    },
+    "feature_only_s42": {
+      "path": "/root/autodl-tmp/maa_answer_utility_repair/runs/20261017T091504Z_prototype_s42/v16_task_supervision_confirmation/feature_only_s42_final.pt",
+      "sha256": "837c40de60e630bfbeee6ac83311d741ed2d844d28dd9b40ecc55bffb21b3a7f"
+    },
+    "coarse_s42": {
+      "path": "/root/autodl-tmp/maa_answer_utility_repair/runs/20261017T091504Z_prototype_s42/v11_spatial_evidence_repair_s42/coarse_no_cross_final.pt",
+      "sha256": "1ec6d6006f255dd75ef84880dd8a8b5bd83077080f05cb26860510550a9bd872"
+    }
+  },
+  "fixed_before_predictions": true
+}

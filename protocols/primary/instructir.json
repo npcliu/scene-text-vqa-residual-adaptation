@@ -1,0 +1,18 @@
+{
+  "method": "instructir",
+  "text_manifest_sha256": "9976d04906632f3e72d421e5e36244742c339371b18a6314faa97a6681785db2",
+  "gqa_manifest_sha256": "8e921c96b74bee3afd05d9baf59d0ce91ef721f4383308dbafe60082d45d7e73",
+  "rbench_manifest_sha256": "db9fc5a47002f26e659e1f7b7d3509b2f4687b05cc9ebf58236f63f2a78500b2",
+  "encoder_checkpoint_sha256": "d7a2b7bdea46e068ad88cbaf4c9e08be83c9451de2545324d9615276285617ae",
+  "restoration_assets_sha256": "6718ceb6c08f70ced148b8a5e699b5b7b676dabe1916ec8debc7ee1e8edff21a",
+  "component_provenance_sha256": "a9ade1b83c9d3fee3dc212ccac89a359aeadf4ca9c1fff61b21aa18a1d13ebb1",
+  "method_checkpoint_sha256": null,
+  "evaluation_source_sha256": "7834d63903eed5ac2a315a094a2b8977ca57c1dcdff2e248fd1efdde35e1b177",
+  "restoration_wrapper_sha256": "9c6abb55550a6e5ef8865992f9e9de0a6115b487f7a717eedd5d2f73c78bf303",
+  "registered_protocol_sha256": "7329cdbc48e7ecb6cf54bf717f0d8e2f8e8219fe0c1345efee21e41bb607ed10",
+  "decode": "Text/GQA greedy max32; RBench original per-question seed temp.2 max1024; batch1",
+  "selected_cases": 2789,
+  "max_calls": 3139,
+  "paid_API_calls": 0,
+  "checkpoint_selection": "fixed before predictions; all selected cases retained"
+}

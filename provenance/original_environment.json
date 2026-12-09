@@ -1,0 +1,12 @@
+{
+  "client_date": "2026-10-22",
+  "client_timezone": "Asia/Shanghai",
+  "host_python_for_artifact_tools": "3.12.3",
+  "sources": {
+    "scripts/paper_experiments_supplement.py": "e00ab61a61142cbf64cd01c7fbab2596d8cd2e63e2d52d83dbec2322add65627",
+    "scripts/paper_experiments_artifacts.py": "47983c6c4ca9311710d3a98c5d7a70435eb430f0573231e8dbe6bcb64c8fda21",
+    "scripts/paper_experiments_render.py": "5d014ed772a2f1dee1ac3632dc82198fd97643027898d6121972b74e1a10231e",
+    "scripts/paper_experiments_verify.py": "9a041dd0c2698790af65a1b84c68da48ee0320795503691121a7f81af822ada5"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090 D, 595.71.05, 24564 MiB"
+}

@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-22T04:13:42.690161+00:00",
+  "role": "descriptive supplementary analysis; primary protocol unchanged",
+  "policy": "all semantic and structural types occurring in the fixed official GQA subset; report sample sizes and complete method accuracy; seed42 component gains with nominal intervals; no selection of favorable types",
+  "new_GQA_predictions_at_registration": {
+    "frozen": 0,
+    "ours_s42": 0,
+    "ours_s43": 0,
+    "ours_s44": 0,
+    "question_independent": 0,
+    "pointwise_spatial": 0
+  },
+  "condition_counts": {
+    "semantic": {
+      "rel": 150,
+      "obj": 76,
+      "cat": 20,
+      "attr": 138,
+      "global": 16
+    },
+    "structural": {
+      "choose": 44,
+      "logical": 64,
+      "query": 198,
+      "verify": 88,
+      "compare": 6
+    }
+  }
+}

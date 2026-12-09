@@ -1,0 +1,97 @@
+{
+  "status": "design_only_not_implemented",
+  "proposal": "MAA_SCI选题评估与可实现方案.md",
+  "seed": 42,
+  "base_model_path": "/home/MAA/models/llava-v1.6-mistral-7b",
+  "paired_dataset_path": "/home/MAA/data/maa-datasets",
+  "preserve_existing_run": "/root/autodl-tmp/maa_full_4090/runs/seed42",
+  "new_output_root": "/root/autodl-tmp/maa_answer_utility_repair",
+  "require_separate_training_manifest": true,
+  "require_group_split_and_overlap_audit": true,
+  "qa_annotations_available": false,
+  "vision_feature": {
+    "layer": -2,
+    "exclude_cls": true,
+    "single_view_tokens": 576,
+    "input_dim": 1024,
+    "projected_dim": 4096,
+    "synchronize_clean_degraded_views": true,
+    "inference_layout": "original_llava_anyres_merge_unchanged"
+  },
+  "refiner": {
+    "hidden_dim": 256,
+    "blocks": 2,
+    "heads": 8,
+    "zero_init_output": true
+  },
+  "phase_a": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "scheduler": "cosine",
+    "initial_epochs": 1,
+    "smoke_batch_size": 8,
+    "effective_batch_size": 32,
+    "precision": "bf16",
+    "grad_clip": 1.0,
+    "loss_weights": {"projected_reconstruction": 1.0, "preservation": 0.1, "damage_prediction": 0.1},
+    "freeze_refiner_before_utility_labels": true
+  },
+  "actions": [
+    {"id": 0, "fraction": 0.0, "strength": 0.0},
+    {"id": 1, "fraction": 1.0, "strength": 0.25},
+    {"id": 2, "fraction": 1.0, "strength": 0.5},
+    {"id": 3, "fraction": 1.0, "strength": 1.0},
+    {"id": 4, "fraction": 0.25, "strength": 0.5},
+    {"id": 5, "fraction": 0.25, "strength": 1.0},
+    {"id": 6, "fraction": 0.5, "strength": 0.5},
+    {"id": 7, "fraction": 0.5, "strength": 1.0}
+  ],
+  "controller": {
+    "hidden_dim": 256,
+    "text_encoder_blocks": 1,
+    "frozen_shared_llm_word_embeddings": true,
+    "labels": "actual_answer_rescue_harm_unchanged",
+    "initial_harm_penalty": 2.0,
+    "phase_b_learning_rate": 0.0003,
+    "phase_b_batch_size": 64,
+    "phase_b_max_epochs": 20,
+    "select_checkpoint_on_development_set": true
+  },
+  "decoding": {"temperature": 0, "do_sample": false, "max_new_tokens": 32},
+  "rbench_new_controlled_protocol": {
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "rerun_all_baselines_with_same_protocol": true,
+    "legacy_temperature_0_2_scores_for_reference_only": true,
+    "do_not_claim_calibration_bound_after_protocol_change_without_recalibration": true
+  },
+  "calibration": {
+    "protocol": "fixed_policy_CP_Bonferroni",
+    "family_alpha": 0.05,
+    "conditional_harm_budget": 0.02,
+    "thresholds": [0.0, 0.025, 0.05, 0.075, 0.1, 0.125, 0.15, 0.175, 0.2, 0.225, 0.25, 0.275, 0.3, 0.325, 0.35, 0.375, 0.4, 0.425, 0.45, 0.475, 0.5],
+    "one_question_one_corruption_per_independent_calibration_image": true,
+    "fallback_if_no_policy_passes": "identity",
+    "claim_ood_guarantee": false
+  },
+  "resource_limits": {
+    "feature_cache_max_GiB": 12,
+    "new_dataset_download_budget_GiB": 25,
+    "minimum_remaining_free_GiB": 15,
+    "load_llm_in_phase_a": false,
+    "backpropagate_through_llm_in_phase_b": false,
+    "paid_judge_api": false,
+    "delete_existing_assets": false
+  },
+  "publication_experiments": {
+    "training_seeds": [42, 43, 44],
+    "primary_qa_source": "GQA balanced train with independent image-group development and calibration",
+    "additional_task": "TextVQA with official scoring",
+    "rbench_use": "locked_final_test_only",
+    "bootstrap_unit": "reference_image_group",
+    "require_go_no_go_before_full_scale": true
+  }
+}

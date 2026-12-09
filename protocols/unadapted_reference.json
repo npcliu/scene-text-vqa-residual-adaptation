@@ -1,0 +1,11 @@
+{
+  "method": "unadapted_base",
+  "gqa_manifest_sha256": "8e921c96b74bee3afd05d9baf59d0ce91ef721f4383308dbafe60082d45d7e73",
+  "source_sha256": "f238fa226b2645d2ced2205fad0a38a5a30dbe71e0a7621eff14043b3bb5a893",
+  "backbone": "original liuhaotian/llava-v1.6-mistral-7b; no visual adaptation",
+  "decoding": "identical to frozen shared-checkpoint evaluation",
+  "conditions": 600,
+  "max_calls": 604,
+  "selection": "all registered GQA conditions; no tuning",
+  "prior_other_method_results_observed": true
+}

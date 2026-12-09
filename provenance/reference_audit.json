@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-22",
+  "scope": "Additional primary-source checks for closest work, baseline identity, backbone version, and target-journal requirements; other established citations retained from the prior reference audit.",
+  "primary_sources": {
+    "journal_instructions": "https://link.springer.com/journal/371/submission-guidelines",
+    "instructir_publisher": "https://link.springer.com/chapter/10.1007/978-3-031-72764-1_1",
+    "ram_publisher": "https://link.springer.com/chapter/10.1007/978-3-031-72995-9_21",
+    "adair_official": "https://github.com/c-yn/AdaIR",
+    "moceir_publisher": "https://ieeexplore.ieee.org/abstract/document/11093587",
+    "moceir_official_paper": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zamfir_Complexity_Experts_are_Task-Discriminative_Learners_for_Any_Image_Restoration_CVPR_2025_paper.pdf",
+    "backbone_version": "https://llava-vl.github.io/blog/2024-01-30-llava-next/",
+    "robust_r1": "https://ojs.aaai.org/index.php/AAAI/article/view/37902",
+    "prior_adapter": "https://proceedings.mlr.press/v306/li26hs.html",
+    "vlm_robustbench": "https://proceedings.mlr.press/v306/saxena26b.html",
+    "latent_denoising_author_version": "https://arxiv.org/abs/2604.21343",
+    "gapsight_author_version": "https://arxiv.org/abs/2608.21762",
+    "question_visual_intervention": "https://arxiv.org/abs/2502.17422",
+    "bottleneck_principle": "https://proceedings.mlr.press/v97/houlsby19a.html",
+    "rbench_release": "https://github.com/Q-Future/R-Bench"
+  },
+  "changes": [
+    "Added original LLaVA-NeXT release citation and Robust-R1.",
+    "Added publisher DOI and pagination for selected baselines.",
+    "ECCV references use publisher citation year 2025; conference designation remains ECCV 2024.",
+    "Latent-denoising venue status follows the authors arXiv comment; GapSight is cited as a preprint.",
+    "TVC layout kept at user request; author metadata and author-specific declarations deferred."
+  ]
+}

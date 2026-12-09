@@ -1,0 +1,52 @@
+{
+  "ours_s42": {
+    "file": "weights/ours_s42.pt",
+    "sha256": "1ec6d6006f255dd75ef84880dd8a8b5bd83077080f05cb26860510550a9bd872",
+    "bytes": 1872198
+  },
+  "ours_s43": {
+    "file": "weights/ours_s43.pt",
+    "sha256": "13e1f0aca8f2ca8e8c0afcdf5535341d33aef40527e5fb53bcb8d74af7d27f7b",
+    "bytes": 1872103
+  },
+  "ours_s44": {
+    "file": "weights/ours_s44.pt",
+    "sha256": "e470a736b94651381708ca760bcd43c3d1194dd52b29003d5b46c773d7eff90c",
+    "bytes": 1872103
+  },
+  "feature_only": {
+    "file": "weights/feature_only.pt",
+    "sha256": "837c40de60e630bfbeee6ac83311d741ed2d844d28dd9b40ecc55bffb21b3a7f",
+    "bytes": 1872281
+  },
+  "no_anchor": {
+    "file": "weights/no_anchor.pt",
+    "sha256": "aa1804c5638f76453a21b4ee25ee4a06c9c4c921fba9666e5d8d46a87be80172",
+    "bytes": 1872198
+  },
+  "token_anchor": {
+    "file": "weights/token_anchor.pt",
+    "sha256": "62047d44e45928520053c24bb0e484aa06601a393ceff57d741cc4fe2eea71bf",
+    "bytes": 1872300
+  },
+  "question_independent": {
+    "file": "weights/question_independent.pt",
+    "sha256": "5040917acdf4eb4f56d8fbbe9bf7c03065bfb38453ca17946736c4d5edf3edf3",
+    "bytes": 1889013
+  },
+  "pointwise_spatial": {
+    "file": "weights/pointwise_spatial.pt",
+    "sha256": "fabded438b58e452fffb56561f380ef3d3b576092182a5f068bd6b7ef5c3d8ee",
+    "bytes": 1888953
+  },
+  "bottleneck_s42": {
+    "file": "weights/bottleneck_s42.pt",
+    "sha256": "396f96f89d7e524e934ba933f4fdbfcb9d34eb6c3943ab8465b96007e47b3d87",
+    "bytes": 1867761
+  },
+  "shared_visual_adapter": {
+    "file": "weights/shared_visual_adapter.pt",
+    "sha256": "d7a2b7bdea46e068ad88cbaf4c9e08be83c9451de2545324d9615276285617ae",
+    "bytes": 101376333
+  }
+}

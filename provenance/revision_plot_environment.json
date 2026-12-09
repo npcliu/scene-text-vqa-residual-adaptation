@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3",
+  "interpreter": "/root/miniconda3/bin/python",
+  "matplotlib": "3.10.5",
+  "numpy": "2.3.2",
+  "summary_sha256": "8c39748b6cdf68b446bcd0b48a1100d36609cdd93b7adca7860f6a7f1f74c78d",
+  "figures": {
+    "experiments_recent_comparison.pdf": "02c5f530cefa2ff596e4193ecacf1c52f9211a5bf47cc0e901b2e3cb48f5d884",
+    "experiments_design_ablation.pdf": "8e61ae6d6ce70a1deda1455c372f0d295cb9659e8ef7f2707be1b7e0eb68c3a8",
+    "experiments_cross_dataset_corruptions.pdf": "813edbeff61dea166b044c23b0ca1f3ff2e9e001e124c070bf02cc60eb10ecc8"
+  },
+  "scientific_values_changed": false,
+  "consistent_axes_within_each_figure": true
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "shared frozen components, not newly proposed parameters",
+  "base_model": "liuhaotian/llava-v1.6-mistral-7b",
+  "visual_checkpoint": "/home/MAA/runs/maa_full_4090/seed42/best_adapter.pth",
+  "visual_checkpoint_sha256": "d7a2b7bdea46e068ad88cbaf4c9e08be83c9451de2545324d9615276285617ae",
+  "existing_visual_adapter_architecture": "MAA, 24 layers; original method is credited in related work and this implementation manifest",
+  "existing_visual_adapter_parameters": 25312008,
+  "existing_source_report": "reports/maa_full_4090/FINAL_REPORT.md",
+  "proposed_parameters": 466752,
+  "comparison_policy": "identical frozen visual checkpoint for every restoration baseline and the proposed residual method; no prior module attributed to this paper",
+  "existing_component_training": {
+    "training_pairs": 71849,
+    "epoch": 1,
+    "optimizer_updates": 2246,
+    "effective_batch_size": 32,
+    "validation_split": "original pair-level split; not independent downstream evaluation",
+    "source_report": "reports/maa_full_4090/FINAL_REPORT.md"
+  }
+}

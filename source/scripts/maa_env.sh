@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Source this file from the repository or a tmux session.
+export MAA_ROOT=/home/MAA
+export MAA_STORAGE=/root/autodl-tmp/maa_full_4090
+export MAA_ENV_PREFIX="$MAA_STORAGE/envs/maa"
+export CONDA_PKGS_DIRS="$MAA_STORAGE/conda_pkgs"
+export PIP_CACHE_DIR="$MAA_STORAGE/pip_cache"
+export PIP_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
+export UV_CACHE_DIR="$MAA_STORAGE/uv_cache"
+export UV_HTTP_TIMEOUT=120
+export UV_HTTP_RETRIES=10
+export TMPDIR="$MAA_STORAGE/tmp"
+export HF_HOME="$MAA_STORAGE/hf_cache"
+export HF_HUB_DOWNLOAD_TIMEOUT=300
+export HF_HUB_ETAG_TIMEOUT=60
+export MAA_DOWNLOAD_TRANSPORT=aria2
+export PYTHONUNBUFFERED=1
+export MAA_BASE_MODEL="$MAA_ROOT/models/llava-v1.6-mistral-7b"
+export MAA_DATASET="$MAA_ROOT/data/maa-datasets"
+export PATH="$MAA_ENV_PREFIX/bin:$PATH"

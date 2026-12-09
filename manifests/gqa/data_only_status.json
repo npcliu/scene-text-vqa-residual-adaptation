@@ -1,0 +1,11 @@
+{
+  "utc": "2026-10-22T02:46:26.763499+00:00",
+  "stage": "completed_data_only",
+  "image_groups": 200,
+  "clean_questions": 200,
+  "noisy_conditions": 400,
+  "downloaded_selected_image_bytes": 44124568,
+  "rejected_duplicates": 6,
+  "new_model_calls": 0,
+  "manifest_sha256": "8e921c96b74bee3afd05d9baf59d0ce91ef721f4383308dbafe60082d45d7e73"
+}

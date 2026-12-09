@@ -1,0 +1,4802 @@
+[
+  {
+    "image_id": "2337132",
+    "questions": [
+      {
+        "question_id": "021062716",
+        "question": "Does the fence have brown color?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrK",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2412014",
+    "questions": [
+      {
+        "question_id": "10767866",
+        "question": "What do the tennis racket of the men and the table have in common?",
+        "answer": "material",
+        "types": {
+          "detailed": "twoCommon",
+          "semantic": "attr",
+          "structural": "compare"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2414690",
+    "questions": [
+      {
+        "question_id": "03273670",
+        "question": "Is the blond woman wearing a sweater?",
+        "answer": "no",
+        "types": {
+          "detailed": "relVerifyCo",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2319247",
+    "questions": [
+      {
+        "question_id": "03295873",
+        "question": "Which color is the short hair?",
+        "answer": "gray",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2391784",
+    "questions": [
+      {
+        "question_id": "04214471",
+        "question": "Is the white animal to the right or to the left of the fence on the left side?",
+        "answer": "right",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2415414",
+    "questions": [
+      {
+        "question_id": "04490802",
+        "question": "Are there both snowboards and shields?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAndC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2384429",
+    "questions": [
+      {
+        "question_id": "07874559",
+        "question": "What color is the vase?",
+        "answer": "cream colored",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2385697",
+    "questions": [
+      {
+        "question_id": "00816323",
+        "question": "What vehicle is made of the same material as the door?",
+        "answer": "car",
+        "types": {
+          "detailed": "sameMaterialRelate",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2351699",
+    "questions": [
+      {
+        "question_id": "14635356",
+        "question": "What is in the bottle?",
+        "answer": "soap",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2352065",
+    "questions": [
+      {
+        "question_id": "136594",
+        "question": "Do you see either remote controls or speakers in this scene?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2358212",
+    "questions": [
+      {
+        "question_id": "03931836",
+        "question": "On which side is the bear?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "713316",
+    "questions": [
+      {
+        "question_id": "13403429",
+        "question": "Is the young child on the left side of the photo?",
+        "answer": "no",
+        "types": {
+          "detailed": "positionVerifyC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2380658",
+    "questions": [
+      {
+        "question_id": "04247989",
+        "question": "Does the shirt have black color?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrK",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2403045",
+    "questions": [
+      {
+        "question_id": "05276896",
+        "question": "Who is wearing the jeans?",
+        "answer": "woman",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2316447",
+    "questions": [
+      {
+        "question_id": "02389178",
+        "question": "Is the wood cabinet on the right of the picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "positionVerify",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2398205",
+    "questions": [
+      {
+        "question_id": "071035334",
+        "question": "What animal is the woman looking at?",
+        "answer": "cat",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2343822",
+    "questions": [
+      {
+        "question_id": "16662817",
+        "question": "Is the open book thin or fat?",
+        "answer": "fat",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2397097",
+    "questions": [
+      {
+        "question_id": "0850837",
+        "question": "Are there any black buses?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAttrC",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1723",
+    "questions": [
+      {
+        "question_id": "10423765",
+        "question": "Is there a giraffe in this scene?",
+        "answer": "no",
+        "types": {
+          "detailed": "existC",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2322026",
+    "questions": [
+      {
+        "question_id": "08736064",
+        "question": "Of what color are the shorts that the man is wearing?",
+        "answer": "white",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2392742",
+    "questions": [
+      {
+        "question_id": "08410038",
+        "question": "Who is riding?",
+        "answer": "people",
+        "types": {
+          "detailed": "activityWho",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2397697",
+    "questions": [
+      {
+        "question_id": "0517766",
+        "question": "What is under the clock?",
+        "answer": "windows",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2380898",
+    "questions": [
+      {
+        "question_id": "03766269",
+        "question": "Are there candles or magazines?",
+        "answer": "no",
+        "types": {
+          "detailed": "existOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2318261",
+    "questions": [
+      {
+        "question_id": "02189600",
+        "question": "Is the car in the top of the picture?",
+        "answer": "no",
+        "types": {
+          "detailed": "positionVerifyC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2328496",
+    "questions": [
+      {
+        "question_id": "0830879",
+        "question": "Is the water surrounded by the green trees?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2363785",
+    "questions": [
+      {
+        "question_id": "19415442",
+        "question": "What kind of vegetable is inside the sandwich?",
+        "answer": "lettuce",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2331224",
+    "questions": [
+      {
+        "question_id": "12138902",
+        "question": "Is the curtain on the left side of the image?",
+        "answer": "yes",
+        "types": {
+          "detailed": "positionVerify",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2417684",
+    "questions": [
+      {
+        "question_id": "03662203",
+        "question": "Are there both a bus and a mirror in this image?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAndC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2382787",
+    "questions": [
+      {
+        "question_id": "12664513",
+        "question": "Is the ground white?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2377037",
+    "questions": [
+      {
+        "question_id": "031050314",
+        "question": "Is the small chimney in the bottom part of the picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "positionVerify",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2318810",
+    "questions": [
+      {
+        "question_id": "14195582",
+        "question": "On which side is the picture?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2371593",
+    "questions": [
+      {
+        "question_id": "07918509",
+        "question": "In which part of the picture is the cat, the bottom or the top?",
+        "answer": "top",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2330829",
+    "questions": [
+      {
+        "question_id": "08998966",
+        "question": "Do the snow pants look yellow or red?",
+        "answer": "red",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2376842",
+    "questions": [
+      {
+        "question_id": "04926154",
+        "question": "Who is wearing the pants?",
+        "answer": "skier",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2316840",
+    "questions": [
+      {
+        "question_id": "05445324",
+        "question": "Which color is the jacket the man is wearing?",
+        "answer": "red",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2319506",
+    "questions": [
+      {
+        "question_id": "11953390",
+        "question": "Is the small bottle on the left?",
+        "answer": "no",
+        "types": {
+          "detailed": "positionVerifyC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2341611",
+    "questions": [
+      {
+        "question_id": "05676000",
+        "question": "Is the bird in the top of the picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "positionVerify",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2359328",
+    "questions": [
+      {
+        "question_id": "15708101",
+        "question": "Who do you think is wearing glasses?",
+        "answer": "boy",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1498",
+    "questions": [
+      {
+        "question_id": "19797047",
+        "question": "Which part is the man in?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2384254",
+    "questions": [
+      {
+        "question_id": "07721390",
+        "question": "Do you see tables or beds that are not white?",
+        "answer": "no",
+        "types": {
+          "detailed": "existThatOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2382001",
+    "questions": [
+      {
+        "question_id": "11222399",
+        "question": "What is the elephant that is not big standing in?",
+        "answer": "grass",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "3536",
+    "questions": [
+      {
+        "question_id": "01612613",
+        "question": "Are there both a door and a window in the picture?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAndC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2416153",
+    "questions": [
+      {
+        "question_id": "16148859",
+        "question": "Are there both bears and hearts in this scene?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAnd",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2318738",
+    "questions": [
+      {
+        "question_id": "07371362",
+        "question": "Are there any boys to the left of the kite that is on the ground?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existRelS",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2364861",
+    "questions": [
+      {
+        "question_id": "03346630",
+        "question": "Who is wearing a shirt?",
+        "answer": "girl",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2383614",
+    "questions": [
+      {
+        "question_id": "05404194",
+        "question": "Do you see people to the left of the racket the net is at?",
+        "answer": "no",
+        "types": {
+          "detailed": "existRelSRC",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2349334",
+    "questions": [
+      {
+        "question_id": "161064904",
+        "question": "What is the drink to the right of the plate that is in the center?",
+        "answer": "beer",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2364109",
+    "questions": [
+      {
+        "question_id": "19645351",
+        "question": "Is the house on the left side?",
+        "answer": "no",
+        "types": {
+          "detailed": "positionVerifyC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2335642",
+    "questions": [
+      {
+        "question_id": "18633392",
+        "question": "Where is the platform?",
+        "answer": "train station",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2403109",
+    "questions": [
+      {
+        "question_id": "17891206",
+        "question": "Do you see any boxes on the shelf made of wire?",
+        "answer": "no",
+        "types": {
+          "detailed": "existRelSC",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1591853",
+    "questions": [
+      {
+        "question_id": "09360240",
+        "question": "Does this table look dark brown or blue?",
+        "answer": "blue",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2378524",
+    "questions": [
+      {
+        "question_id": "02746851",
+        "question": "Is the ripe fruit in the bottom part or in the top of the picture?",
+        "answer": "bottom",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2372858",
+    "questions": [
+      {
+        "question_id": "18507678",
+        "question": "Where is this bench?",
+        "answer": "garden",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2374543",
+    "questions": [
+      {
+        "question_id": "1424925",
+        "question": "The tag is on what?",
+        "answer": "bench",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2344852",
+    "questions": [
+      {
+        "question_id": "03304267",
+        "question": "The helmet is on what?",
+        "answer": "bike",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2402809",
+    "questions": [
+      {
+        "question_id": "15526536",
+        "question": "What is the animal that leans on the post called?",
+        "answer": "bear",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2370806",
+    "questions": [
+      {
+        "question_id": "17691799",
+        "question": "Where is the man?",
+        "answer": "water",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2354301",
+    "questions": [
+      {
+        "question_id": "04113722",
+        "question": "Which place is it?",
+        "answer": "park",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2385865",
+    "questions": [
+      {
+        "question_id": "17425010",
+        "question": "What animal is in the grass?",
+        "answer": "giraffe",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2367683",
+    "questions": [
+      {
+        "question_id": "06632191",
+        "question": "Where is the woman?",
+        "answer": "sink",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2317688",
+    "questions": [
+      {
+        "question_id": "13611229",
+        "question": "Who is wearing boots?",
+        "answer": "man",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2326502",
+    "questions": [
+      {
+        "question_id": "141008231",
+        "question": "How old is she?",
+        "answer": "little",
+        "types": {
+          "detailed": "how",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2381903",
+    "questions": [
+      {
+        "question_id": "06980117",
+        "question": "What is the wire on?",
+        "answer": "fence",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2400299",
+    "questions": [
+      {
+        "question_id": "07866399",
+        "question": "Is there a black door or window?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAttrOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2315598",
+    "questions": [
+      {
+        "question_id": "01637969",
+        "question": "Are the glasses in the bottom part or in the top of the picture?",
+        "answer": "bottom",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2398398",
+    "questions": [
+      {
+        "question_id": "04763597",
+        "question": "What is the person with the dog doing?",
+        "answer": "walking",
+        "types": {
+          "detailed": "activity",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2365785",
+    "questions": [
+      {
+        "question_id": "14503027",
+        "question": "What color is the sky?",
+        "answer": "blue",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2328395",
+    "questions": [
+      {
+        "question_id": "15239752",
+        "question": "What is the sign inside of?",
+        "answer": "bus",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2387357",
+    "questions": [
+      {
+        "question_id": "07646022",
+        "question": "What's the statue holding?",
+        "answer": "umbrella",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "713655",
+    "questions": [
+      {
+        "question_id": "12730976",
+        "question": "Is the woman to the right of a ski?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2355262",
+    "questions": [
+      {
+        "question_id": "01192415",
+        "question": "Is the skateboard below a boy?",
+        "answer": "no",
+        "types": {
+          "detailed": "relVerifyCo",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2331194",
+    "questions": [
+      {
+        "question_id": "14722070",
+        "question": "Do the animals have different species?",
+        "answer": "no",
+        "types": {
+          "detailed": "diffAnimalsC",
+          "semantic": "attr",
+          "structural": "compare"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2346161",
+    "questions": [
+      {
+        "question_id": "04194727",
+        "question": "What is the man on?",
+        "answer": "bike",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2394152",
+    "questions": [
+      {
+        "question_id": "11211596",
+        "question": "Are there both plates and tables in the photo?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAnd",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2337130",
+    "questions": [
+      {
+        "question_id": "02957445",
+        "question": "What does the boy sit on?",
+        "answer": "skateboard",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "285728",
+    "questions": [
+      {
+        "question_id": "11576378",
+        "question": "Do you see a pillow or a chair there?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "3826",
+    "questions": [
+      {
+        "question_id": "09877661",
+        "question": "Are there any fire hydrants next to the road?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existRelS",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2373862",
+    "questions": [
+      {
+        "question_id": "07355234",
+        "question": "Which kind of furniture isn't brown?",
+        "answer": "table",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2417395",
+    "questions": [
+      {
+        "question_id": "116199",
+        "question": "What color is the field, green or brown?",
+        "answer": "green",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2410567",
+    "questions": [
+      {
+        "question_id": "00511526",
+        "question": "Is that sky cloudless?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2357683",
+    "questions": [
+      {
+        "question_id": "16701595",
+        "question": "Which side of the photo is the fork on?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2346536",
+    "questions": [
+      {
+        "question_id": "19875334",
+        "question": "Which kind of fruit is to the right of the bread?",
+        "answer": "banana",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2411098",
+    "questions": [
+      {
+        "question_id": "16541630",
+        "question": "Is there an umbrella or a fence in this photo?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2322673",
+    "questions": [
+      {
+        "question_id": "13376764",
+        "question": "Which kind of animal is white?",
+        "answer": "horse",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "3381",
+    "questions": [
+      {
+        "question_id": "07640365",
+        "question": "What type of vehicle is to the left of the umbrellas that the chairs are under of?",
+        "answer": "car",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2393273",
+    "questions": [
+      {
+        "question_id": "1170873",
+        "question": "How large is the dome in the window?",
+        "answer": "large",
+        "types": {
+          "detailed": "how",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2395204",
+    "questions": [
+      {
+        "question_id": "0778420",
+        "question": "What animal is long?",
+        "answer": "giraffe",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2414682",
+    "questions": [
+      {
+        "question_id": "19640715",
+        "question": "What is he wearing?",
+        "answer": "jacket",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2372402",
+    "questions": [
+      {
+        "question_id": "09300438",
+        "question": "What is in the pocket that is shown in the photo?",
+        "answer": "ball",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2404711",
+    "questions": [
+      {
+        "question_id": "12814125",
+        "question": "On which side of the photo is the skateboard?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2376039",
+    "questions": [
+      {
+        "question_id": "161013366",
+        "question": "What is the person walking on?",
+        "answer": "bricks",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2407245",
+    "questions": [
+      {
+        "question_id": "02800510",
+        "question": "What is the apple on?",
+        "answer": "leaf",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2328674",
+    "questions": [
+      {
+        "question_id": "01604978",
+        "question": "Is the jet in the top part of the photo?",
+        "answer": "yes",
+        "types": {
+          "detailed": "positionVerify",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "150495",
+    "questions": [
+      {
+        "question_id": "04485615",
+        "question": "On which side is the hair dryer?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2355007",
+    "questions": [
+      {
+        "question_id": "17967158",
+        "question": "Is the color of the uniform blue?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2360005",
+    "questions": [
+      {
+        "question_id": "14489333",
+        "question": "What are the wires hanging on?",
+        "answer": "pole",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2406473",
+    "questions": [
+      {
+        "question_id": "03581759",
+        "question": "What size is the motorbike?",
+        "answer": "large",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2352159",
+    "questions": [
+      {
+        "question_id": "07940348",
+        "question": "Who is wearing jeans?",
+        "answer": "lady",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2332614",
+    "questions": [
+      {
+        "question_id": "04170035",
+        "question": "Is the bottle on the right or on the left side of the image?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2338447",
+    "questions": [
+      {
+        "question_id": "15695634",
+        "question": "In which part of the photo is the stove, the top or the bottom?",
+        "answer": "bottom",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2345290",
+    "questions": [
+      {
+        "question_id": "12311183",
+        "question": "Are the jeans dark?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2396640",
+    "questions": [
+      {
+        "question_id": "11530217",
+        "question": "Is there either any white keyboard or Wii remotes?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAttrOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2367190",
+    "questions": [
+      {
+        "question_id": "18225018",
+        "question": "What is under the sink?",
+        "answer": "door",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2359166",
+    "questions": [
+      {
+        "question_id": "051061480",
+        "question": "Are there either any red stop signs or cars?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAttrOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2402655",
+    "questions": [
+      {
+        "question_id": "11265810",
+        "question": "How large is the white rope?",
+        "answer": "large",
+        "types": {
+          "detailed": "how",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2331354",
+    "questions": [
+      {
+        "question_id": "13183078",
+        "question": "Is the vase white or blue?",
+        "answer": "white",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2331490",
+    "questions": [
+      {
+        "question_id": "13757296",
+        "question": "On which side of the image is the horse?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2416928",
+    "questions": [
+      {
+        "question_id": "04794604",
+        "question": "Do you see either cars or bags in this photograph?",
+        "answer": "no",
+        "types": {
+          "detailed": "existOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2398287",
+    "questions": [
+      {
+        "question_id": "17968832",
+        "question": "Which place is it?",
+        "answer": "swimming pool",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2408048",
+    "questions": [
+      {
+        "question_id": "18453992",
+        "question": "On which side of the image is the colorful blanket?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2348236",
+    "questions": [
+      {
+        "question_id": "05837174",
+        "question": "Which kind of furniture in the photograph is made of wood?",
+        "answer": "closet",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2369002",
+    "questions": [
+      {
+        "question_id": "17156367",
+        "question": "What place is it?",
+        "answer": "street",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2379457",
+    "questions": [
+      {
+        "question_id": "17751034",
+        "question": "Which color is the pillow in the center of the picture?",
+        "answer": "white",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2388788",
+    "questions": [
+      {
+        "question_id": "12621888",
+        "question": "Which side of the image is the wet man on?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2328196",
+    "questions": [
+      {
+        "question_id": "09849669",
+        "question": "What color is the floor?",
+        "answer": "white",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2363706",
+    "questions": [
+      {
+        "question_id": "0947418",
+        "question": "Does the pillow to the right of the woman look red?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrK",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2379179",
+    "questions": [
+      {
+        "question_id": "00390195",
+        "question": "What animal is the collar on, a cat or a squirrel?",
+        "answer": "cat",
+        "types": {
+          "detailed": "categoryRelOChoose",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1761",
+    "questions": [
+      {
+        "question_id": "04128223",
+        "question": "Are there any people to the left of the red car?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existRelS",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2342674",
+    "questions": [
+      {
+        "question_id": "01904363",
+        "question": "Are there any black numbers?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAttr",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2346857",
+    "questions": [
+      {
+        "question_id": "06778189",
+        "question": "Which kind of furniture is the cat lying in?",
+        "answer": "chair",
+        "types": {
+          "detailed": "categoryRelO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2377682",
+    "questions": [
+      {
+        "question_id": "03983191",
+        "question": "Are there any trains or cars in the scene?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2414662",
+    "questions": [
+      {
+        "question_id": "12160304",
+        "question": "Is the flower on the bag that the woman is holding?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2389662",
+    "questions": [
+      {
+        "question_id": "10966324",
+        "question": "What is pulled by the small vehicle?",
+        "answer": "luggage",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2387312",
+    "questions": [
+      {
+        "question_id": "17663090",
+        "question": "Is the rope to the right or to the left of the white boat?",
+        "answer": "left",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2388811",
+    "questions": [
+      {
+        "question_id": "08341017",
+        "question": "Do you see surfers that are not dry?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAttrNot",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2402403",
+    "questions": [
+      {
+        "question_id": "0449488",
+        "question": "Is the plane above the camera?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2365929",
+    "questions": [
+      {
+        "question_id": "08748345",
+        "question": "What is the white animal called?",
+        "answer": "giraffe",
+        "types": {
+          "detailed": "categoryAttr",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2411855",
+    "questions": [
+      {
+        "question_id": "06775543",
+        "question": "Is the red apple to the left or to the right of the banana of the plate?",
+        "answer": "left",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1526",
+    "questions": [
+      {
+        "question_id": "09725572",
+        "question": "What length is the desk?",
+        "answer": "short",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1591920",
+    "questions": [
+      {
+        "question_id": "08820931",
+        "question": "Is the suitcase to the left or to the right of the bag the bottle is to the left of?",
+        "answer": "right",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2414912",
+    "questions": [
+      {
+        "question_id": "17790057",
+        "question": "Are there bottles in the picture?",
+        "answer": "no",
+        "types": {
+          "detailed": "existC",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2318581",
+    "questions": [
+      {
+        "question_id": "14910904",
+        "question": "Is the white phone on the right or on the left of the image?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2346673",
+    "questions": [
+      {
+        "question_id": "01775424",
+        "question": "Are there either sheets or beds?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2337523",
+    "questions": [
+      {
+        "question_id": "17201388",
+        "question": "What animal is brown?",
+        "answer": "horse",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2328249",
+    "questions": [
+      {
+        "question_id": "07406502",
+        "question": "Is the baseball player to the right or to the left of the catcher on the right?",
+        "answer": "left",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2382258",
+    "questions": [
+      {
+        "question_id": "00143831",
+        "question": "Are both the puddle and the sky the same color?",
+        "answer": "yes",
+        "types": {
+          "detailed": "twoSame",
+          "semantic": "attr",
+          "structural": "compare"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2409066",
+    "questions": [
+      {
+        "question_id": "16413761",
+        "question": "On which side of the image is the bottle?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2340375",
+    "questions": [
+      {
+        "question_id": "18387647",
+        "question": "On which side is the mirror?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2394367",
+    "questions": [
+      {
+        "question_id": "11713971",
+        "question": "Is it an indoors scene?",
+        "answer": "yes",
+        "types": {
+          "detailed": "locationVerify",
+          "semantic": "global",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2376544",
+    "questions": [
+      {
+        "question_id": "01150439",
+        "question": "Is he eating a pizza?",
+        "answer": "no",
+        "types": {
+          "detailed": "relVerifyCo",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2389800",
+    "questions": [
+      {
+        "question_id": "171021504",
+        "question": "What is around the letters on the wall?",
+        "answer": "frame",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2383630",
+    "questions": [
+      {
+        "question_id": "18578974",
+        "question": "Are there both bags and coats in this photo?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAnd",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2374264",
+    "questions": [
+      {
+        "question_id": "16267709",
+        "question": "Do you see either any skis or motorcycles in this picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2357469",
+    "questions": [
+      {
+        "question_id": "19601385",
+        "question": "Which place is pictured, a beach or a garden?",
+        "answer": "beach",
+        "types": {
+          "detailed": "placeChoose",
+          "semantic": "global",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2394089",
+    "questions": [
+      {
+        "question_id": "10676694",
+        "question": "Does the jacket have red color?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrK",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2352988",
+    "questions": [
+      {
+        "question_id": "00722672",
+        "question": "Is there a door in this picture?",
+        "answer": "no",
+        "types": {
+          "detailed": "existC",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2321163",
+    "questions": [
+      {
+        "question_id": "067425",
+        "question": "Who is wearing the swimsuit?",
+        "answer": "woman",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2324014",
+    "questions": [
+      {
+        "question_id": "04959925",
+        "question": "What is the weather like, cloudless or overcast?",
+        "answer": "cloudless",
+        "types": {
+          "detailed": "weatherChoose",
+          "semantic": "global",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2339145",
+    "questions": [
+      {
+        "question_id": "10576967",
+        "question": "Who is wearing snowboards?",
+        "answer": "people",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2320199",
+    "questions": [
+      {
+        "question_id": "19630270",
+        "question": "Do you see either any metal fences or pots?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAttrOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2389643",
+    "questions": [
+      {
+        "question_id": "041043486",
+        "question": "What color is the shirt?",
+        "answer": "green",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2364978",
+    "questions": [
+      {
+        "question_id": "01726967",
+        "question": "Which kind of baked good is it?",
+        "answer": "pie",
+        "types": {
+          "detailed": "category",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2324591",
+    "questions": [
+      {
+        "question_id": "15132755",
+        "question": "What vegetable is on the colorful plate?",
+        "answer": "broccoli",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1159711",
+    "questions": [
+      {
+        "question_id": "01343782",
+        "question": "On which side of the picture is the mirror?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2085",
+    "questions": [
+      {
+        "question_id": "19866752",
+        "question": "What is the vehicle that is parked in front of the building the wall is on the side of?",
+        "answer": "car",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2403141",
+    "questions": [
+      {
+        "question_id": "12537667",
+        "question": "Does the floor look yellow and dirty?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrs",
+          "semantic": "attr",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2320773",
+    "questions": [
+      {
+        "question_id": "021024162",
+        "question": "What is the man on?",
+        "answer": "skateboard",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2322800",
+    "questions": [
+      {
+        "question_id": "11454956",
+        "question": "Is this a pizza or a donut?",
+        "answer": "donut",
+        "types": {
+          "detailed": "objThisChoose",
+          "semantic": "cat",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2391685",
+    "questions": [
+      {
+        "question_id": "07940201",
+        "question": "What color is the zebra?",
+        "answer": "black",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2333401",
+    "questions": [
+      {
+        "question_id": "17945095",
+        "question": "Where is the sand?",
+        "answer": "shore",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2370523",
+    "questions": [
+      {
+        "question_id": "07673487",
+        "question": "What is the name of the vehicle that is white?",
+        "answer": "van",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2391197",
+    "questions": [
+      {
+        "question_id": "081005700",
+        "question": "Who is wearing the cap?",
+        "answer": "man",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2374121",
+    "questions": [
+      {
+        "question_id": "09296107",
+        "question": "Is the green grass under the giraffe on the right?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2359779",
+    "questions": [
+      {
+        "question_id": "101004661",
+        "question": "Are there any olives that are black?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existThat",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2344798",
+    "questions": [
+      {
+        "question_id": "0250755",
+        "question": "Is the yellow tent to the right or to the left of the man that is holding the cell phone?",
+        "answer": "right",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2318163",
+    "questions": [
+      {
+        "question_id": "06786365",
+        "question": "What is the bowl on, a shelf or a desk?",
+        "answer": "shelf",
+        "types": {
+          "detailed": "categoryRelOChoose",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2409147",
+    "questions": [
+      {
+        "question_id": "09576622",
+        "question": "What does the man hold?",
+        "answer": "phone",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2353322",
+    "questions": [
+      {
+        "question_id": "1692237",
+        "question": "Who is wearing the necklace?",
+        "answer": "girl",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2411655",
+    "questions": [
+      {
+        "question_id": "0647512",
+        "question": "What is the traffic light in front of?",
+        "answer": "leaves",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2379841",
+    "questions": [
+      {
+        "question_id": "00888458",
+        "question": "Are there both glasses and ties in this image?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAndC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2386495",
+    "questions": [
+      {
+        "question_id": "111054362",
+        "question": "Which kind of furniture is right of the bottle?",
+        "answer": "couch",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2354201",
+    "questions": [
+      {
+        "question_id": "01961203",
+        "question": "Is the blanket to the left of a sheet?",
+        "answer": "no",
+        "types": {
+          "detailed": "relVerifyCr",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2323964",
+    "questions": [
+      {
+        "question_id": "04729852",
+        "question": "Are there any benches that are blue in this scene?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAttr",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2391333",
+    "questions": [
+      {
+        "question_id": "01256469",
+        "question": "Are there either any trains or fences in the picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2387623",
+    "questions": [
+      {
+        "question_id": "06271489",
+        "question": "What color is the necktie?",
+        "answer": "gray",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2352611",
+    "questions": [
+      {
+        "question_id": "15585773",
+        "question": "Are there either cars or windows in this photo?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2417729",
+    "questions": [
+      {
+        "question_id": "09152497",
+        "question": "Are there both boats and flags in the picture?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAndC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1592751",
+    "questions": [
+      {
+        "question_id": "12525271",
+        "question": "On which side of the photo is the woman?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2380261",
+    "questions": [
+      {
+        "question_id": "14622605",
+        "question": "Do you see any bananas or grapes in the picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2327269",
+    "questions": [
+      {
+        "question_id": "01435574",
+        "question": "Do you see either any towers or clocks there?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2363597",
+    "questions": [
+      {
+        "question_id": "17717396",
+        "question": "Where is the smoke?",
+        "answer": "field",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2410173",
+    "questions": [
+      {
+        "question_id": "03640761",
+        "question": "What is the person in front of the people doing?",
+        "answer": "skating",
+        "types": {
+          "detailed": "activity",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2413746",
+    "questions": [
+      {
+        "question_id": "06883710",
+        "question": "Does the teddy bear that is not big appear to be resting?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrK",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2374512",
+    "questions": [
+      {
+        "question_id": "13749242",
+        "question": "Is there any food to the right of the bowl on the right?",
+        "answer": "no",
+        "types": {
+          "detailed": "existRelSRC",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2412249",
+    "questions": [
+      {
+        "question_id": "14131291",
+        "question": "Does the bag on the bed look large and white?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrsC",
+          "semantic": "attr",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2394625",
+    "questions": [
+      {
+        "question_id": "1847578",
+        "question": "What is on the saucer on the left side?",
+        "answer": "mug",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2412066",
+    "questions": [
+      {
+        "question_id": "121030831",
+        "question": "What is the device that is to the left of the man the glasses are to the right of?",
+        "answer": "keyboard",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2346143",
+    "questions": [
+      {
+        "question_id": "1872101",
+        "question": "Are there any tools or footballs?",
+        "answer": "no",
+        "types": {
+          "detailed": "existOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2051",
+    "questions": [
+      {
+        "question_id": "1086052",
+        "question": "On which side is the freezer?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2323424",
+    "questions": [
+      {
+        "question_id": "04871094",
+        "question": "What is the barn made of?",
+        "answer": "metal",
+        "types": {
+          "detailed": "material",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2404428",
+    "questions": [
+      {
+        "question_id": "03350348",
+        "question": "What do you think is the food to the right of the pizza?",
+        "answer": "meat",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1159258",
+    "questions": [
+      {
+        "question_id": "14940261",
+        "question": "Does the mouse pad look small?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrKC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2374722",
+    "questions": [
+      {
+        "question_id": "08776031",
+        "question": "Which place is it?",
+        "answer": "park",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1159861",
+    "questions": [
+      {
+        "question_id": "18809706",
+        "question": "Is the helmet red?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2365778",
+    "questions": [
+      {
+        "question_id": "01775717",
+        "question": "Are there birds in the blue sky?",
+        "answer": "no",
+        "types": {
+          "detailed": "existRelSC",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2391758",
+    "questions": [
+      {
+        "question_id": "16159120",
+        "question": "What is the color of the helmet?",
+        "answer": "gold",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2376331",
+    "questions": [
+      {
+        "question_id": "01495251",
+        "question": "Are there either black motorcycles or skateboards?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAttrOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2403570",
+    "questions": [
+      {
+        "question_id": "17454977",
+        "question": "What color is the frisbee the man is throwing?",
+        "answer": "red",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2390459",
+    "questions": [
+      {
+        "question_id": "07307893",
+        "question": "What is the table made of?",
+        "answer": "wood",
+        "types": {
+          "detailed": "material",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2371511",
+    "questions": [
+      {
+        "question_id": "18501875",
+        "question": "What do you think is the color of the apple in the bottom of the image?",
+        "answer": "yellow",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2414210",
+    "questions": [
+      {
+        "question_id": "08258713",
+        "question": "Do you see any white hats or gloves?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAttrOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2322095",
+    "questions": [
+      {
+        "question_id": "07975268",
+        "question": "Are there cars or mirrors in this photo?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2375941",
+    "questions": [
+      {
+        "question_id": "10124331",
+        "question": "Which place is it?",
+        "answer": "field",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2942",
+    "questions": [
+      {
+        "question_id": "15610844",
+        "question": "What kind of place is shown?",
+        "answer": "sidewalk",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2368881",
+    "questions": [
+      {
+        "question_id": "0130756",
+        "question": "How is the item of furniture to the right of the man in the bottom called?",
+        "answer": "dining table",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2338628",
+    "questions": [
+      {
+        "question_id": "03225351",
+        "question": "Do you see both a giraffe and a squirrel there?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAndC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2408984",
+    "questions": [
+      {
+        "question_id": "00833660",
+        "question": "How does the zebra to the left of the other zebra seem to be like, white or maybe black?",
+        "answer": "white",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2386293",
+    "questions": [
+      {
+        "question_id": "03965251",
+        "question": "Do you see both a bear and horse?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAndC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2347520",
+    "questions": [
+      {
+        "question_id": "05149329",
+        "question": "Do the speakers that look round have small size and silver color?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrs",
+          "semantic": "attr",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2400536",
+    "questions": [
+      {
+        "question_id": "15510735",
+        "question": "Do you think the logo is white or blue?",
+        "answer": "white",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "713044",
+    "questions": [
+      {
+        "question_id": "0461631",
+        "question": "What animal is leaning over the fence that is to the right of the woman?",
+        "answer": "giraffe",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2402516",
+    "questions": [
+      {
+        "question_id": "10970207",
+        "question": "Does the shirt look black?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrK",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2381574",
+    "questions": [
+      {
+        "question_id": "00644067",
+        "question": "Is the helmet in the top part or in the bottom of the photo?",
+        "answer": "top",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2315383",
+    "questions": [
+      {
+        "question_id": "02931802",
+        "question": "What is the sky full of?",
+        "answer": "kites",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2343656",
+    "questions": [
+      {
+        "question_id": "04856205",
+        "question": "Do the toilet and the wall have a different colors?",
+        "answer": "no",
+        "types": {
+          "detailed": "twoDifferentC",
+          "semantic": "attr",
+          "structural": "compare"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2384182",
+    "questions": [
+      {
+        "question_id": "11941294",
+        "question": "On which side of the photo is the light bulb?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionQuery",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2414135",
+    "questions": [
+      {
+        "question_id": "04154668",
+        "question": "Where is the zebra standing on?",
+        "answer": "grass",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2388933",
+    "questions": [
+      {
+        "question_id": "05428048",
+        "question": "Is the toast in the top of the image?",
+        "answer": "yes",
+        "types": {
+          "detailed": "positionVerify",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2318561",
+    "questions": [
+      {
+        "question_id": "00179801",
+        "question": "Is there an airplane in the photo that is not white?",
+        "answer": "no",
+        "types": {
+          "detailed": "existAttrNotC",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2320905",
+    "questions": [
+      {
+        "question_id": "111257",
+        "question": "What is the color of the bridge?",
+        "answer": "red",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2319540",
+    "questions": [
+      {
+        "question_id": "06624682",
+        "question": "Who is wearing the t-shirt?",
+        "answer": "man",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2346509",
+    "questions": [
+      {
+        "question_id": "10730069",
+        "question": "Of what color is the tape?",
+        "answer": "black",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2330674",
+    "questions": [
+      {
+        "question_id": "17838286",
+        "question": "What does the man wear?",
+        "answer": "helmet",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2410830",
+    "questions": [
+      {
+        "question_id": "05191735",
+        "question": "What vehicle is in front of the building?",
+        "answer": "truck",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2386308",
+    "questions": [
+      {
+        "question_id": "01695488",
+        "question": "Which color is the lamp to the right of the picture, white or brown?",
+        "answer": "white",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2413588",
+    "questions": [
+      {
+        "question_id": "12281976",
+        "question": "What is the player holding?",
+        "answer": "frisbee",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2372873",
+    "questions": [
+      {
+        "question_id": "0689084",
+        "question": "Is the person who is to the left of the tongs wearing a watch?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2371719",
+    "questions": [
+      {
+        "question_id": "13497731",
+        "question": "Does the sky look blue and cloudy?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrs",
+          "semantic": "attr",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2389875",
+    "questions": [
+      {
+        "question_id": "0161521",
+        "question": "What color are the trees?",
+        "answer": "brown",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2398108",
+    "questions": [
+      {
+        "question_id": "16713315",
+        "question": "What is hanging from the ceiling?",
+        "answer": "chandelier",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2347849",
+    "questions": [
+      {
+        "question_id": "16715416",
+        "question": "What do you think is the color of the shirt?",
+        "answer": "blue",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2366471",
+    "questions": [
+      {
+        "question_id": "16733141",
+        "question": "What place is this image at?",
+        "answer": "skate park",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2376309",
+    "questions": [
+      {
+        "question_id": "10127503",
+        "question": "Who is wearing a helmet?",
+        "answer": "girl",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2369336",
+    "questions": [
+      {
+        "question_id": "06635695",
+        "question": "Does the shirt look green?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttr",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2324294",
+    "questions": [
+      {
+        "question_id": "1950253",
+        "question": "Does the floor look white or brown?",
+        "answer": "white",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2384376",
+    "questions": [
+      {
+        "question_id": "091027998",
+        "question": "Are there either any gorillas or hippoes?",
+        "answer": "no",
+        "types": {
+          "detailed": "existOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2345897",
+    "questions": [
+      {
+        "question_id": "18995527",
+        "question": "Where is the man?",
+        "answer": "mountain",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2393941",
+    "questions": [
+      {
+        "question_id": "16785233",
+        "question": "Is the bicycle to the left of a bench?",
+        "answer": "no",
+        "types": {
+          "detailed": "relVerifyCr",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2362308",
+    "questions": [
+      {
+        "question_id": "08529141",
+        "question": "Are there mannequins or clocks?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2408718",
+    "questions": [
+      {
+        "question_id": "02693208",
+        "question": "Are there players behind the tennis racket to the left of the ball?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existRelS",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2336380",
+    "questions": [
+      {
+        "question_id": "11979004",
+        "question": "What is on the white sign?",
+        "answer": "sticker",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2397348",
+    "questions": [
+      {
+        "question_id": "00997867",
+        "question": "What is the color of the grass?",
+        "answer": "green",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2340858",
+    "questions": [
+      {
+        "question_id": "10803758",
+        "question": "Which kind of vehicle is on the road?",
+        "answer": "bus",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2390512",
+    "questions": [
+      {
+        "question_id": "03473180",
+        "question": "Are there women near the piano on the sidewalk?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existRelS",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2345741",
+    "questions": [
+      {
+        "question_id": "02162566",
+        "question": "Is the shirt both striped and white?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrs",
+          "semantic": "attr",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2354726",
+    "questions": [
+      {
+        "question_id": "00768856",
+        "question": "Are there children or athletes?",
+        "answer": "no",
+        "types": {
+          "detailed": "existOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2393401",
+    "questions": [
+      {
+        "question_id": "11318050",
+        "question": "What does the kneeling person wear?",
+        "answer": "mask",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2324146",
+    "questions": [
+      {
+        "question_id": "19308088",
+        "question": "Which kind of food is to the right of the drink?",
+        "answer": "salad",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2348841",
+    "questions": [
+      {
+        "question_id": "021044711",
+        "question": "What animal sits on the grass?",
+        "answer": "dog",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2409111",
+    "questions": [
+      {
+        "question_id": "02358996",
+        "question": "Are there either any lamps or benches in the image?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2380712",
+    "questions": [
+      {
+        "question_id": "08221927",
+        "question": "What animal is in the water?",
+        "answer": "elephant",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2345081",
+    "questions": [
+      {
+        "question_id": "10980214",
+        "question": "Which color do you think the umbrella which is to the right of the other umbrella is?",
+        "answer": "red",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2327071",
+    "questions": [
+      {
+        "question_id": "07497591",
+        "question": "Who is in the water?",
+        "answer": "man",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2334488",
+    "questions": [
+      {
+        "question_id": "11764634",
+        "question": "Is there any fruit to the left of the container in the middle of the image?",
+        "answer": "no",
+        "types": {
+          "detailed": "existRelSC",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2324132",
+    "questions": [
+      {
+        "question_id": "06312198",
+        "question": "Is the hydrant on the left or on the right of the photo?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2390896",
+    "questions": [
+      {
+        "question_id": "13729280",
+        "question": "Do the flowers by the tunnel look white?",
+        "answer": "no",
+        "types": {
+          "detailed": "verifyAttrKC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2335999",
+    "questions": [
+      {
+        "question_id": "09788701",
+        "question": "Is the doll in the top?",
+        "answer": "no",
+        "types": {
+          "detailed": "positionVerifyC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "214",
+    "questions": [
+      {
+        "question_id": "17398425",
+        "question": "What is the lamp on?",
+        "answer": "pole",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2322049",
+    "questions": [
+      {
+        "question_id": "17207486",
+        "question": "What is the appliance that the clock is on?",
+        "answer": "oven",
+        "types": {
+          "detailed": "categoryRelO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2319494",
+    "questions": [
+      {
+        "question_id": "13376122",
+        "question": "What is the appliance that is in the kitchen?",
+        "answer": "oven",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2400175",
+    "questions": [
+      {
+        "question_id": "00759060",
+        "question": "Are there gloves or helmets?",
+        "answer": "no",
+        "types": {
+          "detailed": "existOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2369768",
+    "questions": [
+      {
+        "question_id": "061010624",
+        "question": "What kind of furniture is empty?",
+        "answer": "chair",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2323010",
+    "questions": [
+      {
+        "question_id": "03230497",
+        "question": "What color is the table?",
+        "answer": "white",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2355973",
+    "questions": [
+      {
+        "question_id": "13677435",
+        "question": "Does the tent have blue color and large size?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrs",
+          "semantic": "attr",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2374402",
+    "questions": [
+      {
+        "question_id": "06522575",
+        "question": "What color do you think the bucket on the left side is?",
+        "answer": "white",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2338738",
+    "questions": [
+      {
+        "question_id": "14163671",
+        "question": "Who is wearing the bikini?",
+        "answer": "surfer",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "150374",
+    "questions": [
+      {
+        "question_id": "13167709",
+        "question": "What is in front of the bench?",
+        "answer": "leaves",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2319119",
+    "questions": [
+      {
+        "question_id": "17515966",
+        "question": "What's before the building?",
+        "answer": "sign",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2372833",
+    "questions": [
+      {
+        "question_id": "01890640",
+        "question": "Is there any train to the right of the trashcan?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existRelS",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "498234",
+    "questions": [
+      {
+        "question_id": "08592163",
+        "question": "Which color is the metal fence, blue or red?",
+        "answer": "blue",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2317656",
+    "questions": [
+      {
+        "question_id": "04921154",
+        "question": "On which side of the photo is the white car, the right or the left?",
+        "answer": "right",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2391104",
+    "questions": [
+      {
+        "question_id": "12450638",
+        "question": "Are there cars on the road?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existRelS",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2381312",
+    "questions": [
+      {
+        "question_id": "03732305",
+        "question": "Is the tree behind a train?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2406659",
+    "questions": [
+      {
+        "question_id": "07664271",
+        "question": "What's the ladder on?",
+        "answer": "fire truck",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2405383",
+    "questions": [
+      {
+        "question_id": "04627277",
+        "question": "Is the long building behind a palm tree?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2400084",
+    "questions": [
+      {
+        "question_id": "17835263",
+        "question": "Which kind of clothing is red?",
+        "answer": "coat",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2354461",
+    "questions": [
+      {
+        "question_id": "18969384",
+        "question": "What is the person balancing on?",
+        "answer": "skis",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2370684",
+    "questions": [
+      {
+        "question_id": "13178477",
+        "question": "What color is the traffic signal on the left?",
+        "answer": "green",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2321680",
+    "questions": [
+      {
+        "question_id": "19689824",
+        "question": "What is the person that is to the right of the house wearing?",
+        "answer": "sweatshirt",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2363794",
+    "questions": [
+      {
+        "question_id": "03472445",
+        "question": "What color do you think the counter has?",
+        "answer": "white",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2335117",
+    "questions": [
+      {
+        "question_id": "101030604",
+        "question": "Which color do you think the tower is?",
+        "answer": "gray",
+        "types": {
+          "detailed": "directWhich",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2391318",
+    "questions": [
+      {
+        "question_id": "14354808",
+        "question": "What is the height of the grass?",
+        "answer": "short",
+        "types": {
+          "detailed": "directOf",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2381239",
+    "questions": [
+      {
+        "question_id": "00805531",
+        "question": "Are the cars to the right or to the left of the white vehicle that is parked on the road?",
+        "answer": "right",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2341072",
+    "questions": [
+      {
+        "question_id": "00769055",
+        "question": "Is there any ice or snow in the image?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2361328",
+    "questions": [
+      {
+        "question_id": "10956847",
+        "question": "What type of animal in the picture is black?",
+        "answer": "cat",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2409525",
+    "questions": [
+      {
+        "question_id": "05124109",
+        "question": "Does the sausage look thick?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttr",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2370567",
+    "questions": [
+      {
+        "question_id": "16246462",
+        "question": "Are there either cars or bikes in the picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existOr",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2328825",
+    "questions": [
+      {
+        "question_id": "11125193",
+        "question": "Is the man sock different in color than the logo?",
+        "answer": "yes",
+        "types": {
+          "detailed": "twoDifferent",
+          "semantic": "attr",
+          "structural": "compare"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2327055",
+    "questions": [
+      {
+        "question_id": "14349140",
+        "question": "Does the clock to the right of the other clock look large?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttrK",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2356494",
+    "questions": [
+      {
+        "question_id": "04901115",
+        "question": "Is the mirror on the right side of the picture?",
+        "answer": "no",
+        "types": {
+          "detailed": "positionVerifyC",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2321280",
+    "questions": [
+      {
+        "question_id": "0985907",
+        "question": "Is the woman on the left side or on the right of the picture?",
+        "answer": "left",
+        "types": {
+          "detailed": "positionChoose",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2394076",
+    "questions": [
+      {
+        "question_id": "18767440",
+        "question": "Which place is it?",
+        "answer": "pasture",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2370590",
+    "questions": [
+      {
+        "question_id": "14785533",
+        "question": "What is the tower in front of?",
+        "answer": "tree",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2406035",
+    "questions": [
+      {
+        "question_id": "12164243",
+        "question": "Does that luggage have red color?",
+        "answer": "yes",
+        "types": {
+          "detailed": "verifyAttr",
+          "semantic": "attr",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2317835",
+    "questions": [
+      {
+        "question_id": "15138867",
+        "question": "Is the faucet to the right or to the left of the towels in the center of the photo?",
+        "answer": "right",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2336294",
+    "questions": [
+      {
+        "question_id": "1067132",
+        "question": "What is the ball on?",
+        "answer": "tree",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2350152",
+    "questions": [
+      {
+        "question_id": "10793472",
+        "question": "What do both the sink and the brush have in common?",
+        "answer": "color",
+        "types": {
+          "detailed": "twoCommon",
+          "semantic": "attr",
+          "structural": "compare"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2343302",
+    "questions": [
+      {
+        "question_id": "1896654",
+        "question": "Which kind of vehicle is in the parking lot?",
+        "answer": "bus",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2376358",
+    "questions": [
+      {
+        "question_id": "18528961",
+        "question": "What is the man wearing?",
+        "answer": "wetsuit",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2354406",
+    "questions": [
+      {
+        "question_id": "16379077",
+        "question": "What are the leaves on?",
+        "answer": "pine tree",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2366725",
+    "questions": [
+      {
+        "question_id": "011029886",
+        "question": "Is there any orange to the left of the strawberry the banana is holding?",
+        "answer": "no",
+        "types": {
+          "detailed": "existRelSRC",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2348453",
+    "questions": [
+      {
+        "question_id": "09938581",
+        "question": "Does the dirt on the lamb seem to be on or off?",
+        "answer": "on",
+        "types": {
+          "detailed": "chooseAttr",
+          "semantic": "attr",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2332666",
+    "questions": [
+      {
+        "question_id": "151034859",
+        "question": "Is the racket to the left or to the right of the player?",
+        "answer": "left",
+        "types": {
+          "detailed": "relChooser",
+          "semantic": "rel",
+          "structural": "choose"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2859",
+    "questions": [
+      {
+        "question_id": "19229210",
+        "question": "Who is wearing a shirt?",
+        "answer": "woman",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2400235",
+    "questions": [
+      {
+        "question_id": "10576919",
+        "question": "Are there balls or frisbees that are not green?",
+        "answer": "no",
+        "types": {
+          "detailed": "existThatOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "347",
+    "questions": [
+      {
+        "question_id": "0111220",
+        "question": "Is the television sitting on a cabinet?",
+        "answer": "yes",
+        "types": {
+          "detailed": "relVerify",
+          "semantic": "rel",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2335922",
+    "questions": [
+      {
+        "question_id": "10100442",
+        "question": "How's the weather?",
+        "answer": "sunny",
+        "types": {
+          "detailed": "weather",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2388740",
+    "questions": [
+      {
+        "question_id": "02308380",
+        "question": "What is holding the camera that looks black and silver?",
+        "answer": "stuffed animal",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2396455",
+    "questions": [
+      {
+        "question_id": "12701994",
+        "question": "Are there either skateboards or clocks in the image?",
+        "answer": "no",
+        "types": {
+          "detailed": "existOrC",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "4548",
+    "questions": [
+      {
+        "question_id": "03658965",
+        "question": "What lies on the table by the chairs?",
+        "answer": "book",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2398946",
+    "questions": [
+      {
+        "question_id": "08758392",
+        "question": "What is the person doing?",
+        "answer": "reading",
+        "types": {
+          "detailed": "activity",
+          "semantic": "attr",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "1159845",
+    "questions": [
+      {
+        "question_id": "05685114",
+        "question": "What vehicle is behind the motorcycle?",
+        "answer": "truck",
+        "types": {
+          "detailed": "categoryRelS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2370009",
+    "questions": [
+      {
+        "question_id": "06477062",
+        "question": "Are there both windows and doors in the image?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAnd",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2405899",
+    "questions": [
+      {
+        "question_id": "08818782",
+        "question": "Do you see any rackets?",
+        "answer": "yes",
+        "types": {
+          "detailed": "exist",
+          "semantic": "obj",
+          "structural": "verify"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2338336",
+    "questions": [
+      {
+        "question_id": "06614254",
+        "question": "What is hanging from the wall?",
+        "answer": "towel",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2367061",
+    "questions": [
+      {
+        "question_id": "09945979",
+        "question": "What is the fence in front of?",
+        "answer": "tree",
+        "types": {
+          "detailed": "relO",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2325861",
+    "questions": [
+      {
+        "question_id": "08899429",
+        "question": "Are there both meat and cheese in the picture?",
+        "answer": "yes",
+        "types": {
+          "detailed": "existAnd",
+          "semantic": "obj",
+          "structural": "logical"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2399777",
+    "questions": [
+      {
+        "question_id": "04906548",
+        "question": "What place was the photo taken at?",
+        "answer": "ocean",
+        "types": {
+          "detailed": "place",
+          "semantic": "global",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2358552",
+    "questions": [
+      {
+        "question_id": "11727436",
+        "question": "Who is swinging the racket?",
+        "answer": "lady",
+        "types": {
+          "detailed": "relS",
+          "semantic": "rel",
+          "structural": "query"
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "2316597",
+    "questions": [
+      {
+        "question_id": "08955346",
+        "question": "What animal is eating?",
+        "answer": "bird",
+        "types": {
+          "detailed": "categoryThat",
+          "semantic": "cat",
+          "structural": "query"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+benchmark,role,method,accuracy_percent,n,sample_std_pp
+TextVQA,noisy,Frozen backbone,59.875,800,
+TextVQA,noisy,InstructIR,60.162499999999994,800,
+TextVQA,noisy,RAM,59.775,800,
+TextVQA,noisy,AdaIR,60.675000000000004,800,
+TextVQA,noisy,MoCE-IR-S,59.612500000000004,800,
+TextVQA,noisy,Ours,61.3875,800,0.2814582562299468
+TextVQA,clean,Frozen backbone,65.925,400,
+TextVQA,clean,InstructIR,65.15,400,
+TextVQA,clean,RAM,65.1,400,
+TextVQA,clean,AdaIR,64.5,400,
+TextVQA,clean,MoCE-IR-S,64.475,400,
+TextVQA,clean,Ours,66.23333333333333,400,0.118145390656321
+GQA,noisy,Frozen backbone,75.5,400,
+GQA,noisy,InstructIR,75.0,400,
+GQA,noisy,RAM,75.0,400,
+GQA,noisy,AdaIR,76.5,400,
+GQA,noisy,MoCE-IR-S,76.0,400,
+GQA,noisy,Ours,75.5,400,0.2500000000000002
+GQA,clean,Frozen backbone,78.0,200,
+GQA,clean,InstructIR,77.0,200,
+GQA,clean,RAM,78.0,200,
+GQA,clean,AdaIR,79.0,200,
+GQA,clean,MoCE-IR-S,78.0,200,
+GQA,clean,Ours,77.83333333333333,200,0.28867513459481314
+RBench,noisy,Frozen backbone,58.18181818181818,495,
+RBench,noisy,InstructIR,58.58585858585859,495,
+RBench,noisy,RAM,57.77777777777777,495,
+RBench,noisy,AdaIR,57.57575757575758,495,
+RBench,noisy,MoCE-IR-S,58.58585858585859,495,
+RBench,noisy,Ours,58.45117845117844,495,0.30859095588928415
+RBench,clean,Frozen backbone,58.906882591093115,494,
+RBench,clean,InstructIR,58.906882591093115,494,
+RBench,clean,RAM,58.906882591093115,494,
+RBench,clean,AdaIR,58.906882591093115,494,
+RBench,clean,MoCE-IR-S,59.10931174089069,494,
+RBench,clean,Ours,59.04183535762484,494,0.5094355219480905

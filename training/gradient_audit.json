@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "zero_initial_feature_parity": true,
+  "separate_loss_gradients": [
+    {
+      "loss": "answer",
+      "value": 1.4495108127593994,
+      "module_gradient_norm": 3.517485285704108
+    },
+    {
+      "loss": "anchor",
+      "value": 0.25264573097229004,
+      "module_gradient_norm": 0.13613688712112518
+    },
+    {
+      "loss": "identity",
+      "value": 5.1899896789109334e-05,
+      "module_gradient_norm": 0.001855256887128601
+    }
+  ],
+  "all_backbone_gradients_absent": true,
+  "audit_perturbation_restored_before_training": true
+}

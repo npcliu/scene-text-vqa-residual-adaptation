@@ -1,0 +1,2892 @@
+{
+  "source": {
+    "url": "https://downloads.cs.stanford.edu/nlp/data/gqa/images.zip",
+    "archive_bytes": 21817965542,
+    "etag": "\"5c55f4cb-51473bbe6\"",
+    "last_modified": "Sat, 02 Feb 2019 19:51:39 GMT",
+    "range_requests": 325,
+    "transferred_bytes": 60075515
+  },
+  "images": [
+    {
+      "member": "images/2337132.jpg",
+      "bytes": 162052,
+      "crc32": "e790685c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2337132.jpg",
+      "sha256": "b34134cd4095b2a602e5ec057238a83fa5a163ee0c13fa9ee63c66b1c0e90e9b",
+      "image_id": "2337132"
+    },
+    {
+      "member": "images/2412014.jpg",
+      "bytes": 86711,
+      "crc32": "dd016f95",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2412014.jpg",
+      "sha256": "132a87df862c7f8ea091d477012cc3d90ce3ba1b0bf1f7bce91f038b2c45e3ca",
+      "image_id": "2412014"
+    },
+    {
+      "member": "images/2414690.jpg",
+      "bytes": 125101,
+      "crc32": "2e8645a7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2414690.jpg",
+      "sha256": "4f6f1b8643d8a6a5389ca5586aaeb87d51307b2bb3bc6e0d251b262328e2f61c",
+      "image_id": "2414690"
+    },
+    {
+      "member": "images/2319247.jpg",
+      "bytes": 93169,
+      "crc32": "7149fbad",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2319247.jpg",
+      "sha256": "2e378611f8eb20a76525f51dc4c0daffd7b675ed8707c6f83ed53e6ed0f28076",
+      "image_id": "2319247"
+    },
+    {
+      "member": "images/2391784.jpg",
+      "bytes": 115214,
+      "crc32": "0b27c582",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2391784.jpg",
+      "sha256": "2f5d5bfb948bc57ee5f54f847c7b2988efb7234835708af2c9b1d576b55fdb55",
+      "image_id": "2391784"
+    },
+    {
+      "member": "images/2415414.jpg",
+      "bytes": 153528,
+      "crc32": "1516af0a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2415414.jpg",
+      "sha256": "c4051d7228ab30247d5352747517847449f19b2ae040d9d53db4c70a80aca0d0",
+      "image_id": "2415414"
+    },
+    {
+      "member": "images/2384429.jpg",
+      "bytes": 159863,
+      "crc32": "564a83ae",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2384429.jpg",
+      "sha256": "704022ef4dadce47c08072051c86ee47f9f9e86e52113deeba283b296b36482d",
+      "image_id": "2384429"
+    },
+    {
+      "member": "images/2385697.jpg",
+      "bytes": 135141,
+      "crc32": "5e79c21a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2385697.jpg",
+      "sha256": "79f48d6044c1bf26b5d3330ca2b19e721914c1166c5b801df5bd8b67a68682aa",
+      "image_id": "2385697"
+    },
+    {
+      "member": "images/2351699.jpg",
+      "bytes": 114410,
+      "crc32": "41a452ac",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2351699.jpg",
+      "sha256": "a73b1c6aaff2de2a19b1f01f04d51a95efb794380146c67ef93501960a831cdf",
+      "image_id": "2351699"
+    },
+    {
+      "member": "images/2352065.jpg",
+      "bytes": 65108,
+      "crc32": "51d68c04",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2352065.jpg",
+      "sha256": "ef3add098f593587841035e0437920926c4e42ed6e0d7425fcf237117ccc494d",
+      "image_id": "2352065"
+    },
+    {
+      "member": "images/2358212.jpg",
+      "bytes": 200597,
+      "crc32": "65924181",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2358212.jpg",
+      "sha256": "03b8dc3ad4ee5255d1ed8c7de9be7d1514960dc20d8601f32f90f04eafcfbad3",
+      "image_id": "2358212"
+    },
+    {
+      "member": "images/713316.jpg",
+      "bytes": 422300,
+      "crc32": "6c46be8d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/713316.jpg",
+      "sha256": "49b9f5161448112ea1d94c07ccb12bb163617a6aa23aa3caf8ddec8bf63353d7",
+      "image_id": "713316"
+    },
+    {
+      "member": "images/2380658.jpg",
+      "bytes": 138548,
+      "crc32": "b13f3b81",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2380658.jpg",
+      "sha256": "1094e2ca90a834e1fa9560deafd991634ff76f72c12db0fe727647310fd8fbe3",
+      "image_id": "2380658"
+    },
+    {
+      "member": "images/2403045.jpg",
+      "bytes": 198517,
+      "crc32": "dd3dc15d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2403045.jpg",
+      "sha256": "e66c6bf394656530d92c76bacb69bf27f821534a9c8aa27d12005a9a3a2f9019",
+      "image_id": "2403045"
+    },
+    {
+      "member": "images/2316447.jpg",
+      "bytes": 68928,
+      "crc32": "ca278364",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2316447.jpg",
+      "sha256": "193ea4980a8faa0eeff18511eb3ecec47c0869123c4d35de2ce4a9f1294e4f5a",
+      "image_id": "2316447"
+    },
+    {
+      "member": "images/2398205.jpg",
+      "bytes": 100070,
+      "crc32": "7432665d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2398205.jpg",
+      "sha256": "a531c4452930c53f1129b5f2745ae182f6ebcdf2121c07ec60083e72c1a69bac",
+      "image_id": "2398205"
+    },
+    {
+      "member": "images/2343822.jpg",
+      "bytes": 53973,
+      "crc32": "3ecd94be",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2343822.jpg",
+      "sha256": "25420a52602603de566dd3a4b43ce5253bae22850c2a94367a07cb3173a2eac0",
+      "image_id": "2343822"
+    },
+    {
+      "member": "images/2397097.jpg",
+      "bytes": 123099,
+      "crc32": "f2eff85a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2397097.jpg",
+      "sha256": "7a78fcd4799f8f9d9c87a59dce31eb17931062002d02a09dacaa3d524865b27a",
+      "image_id": "2397097"
+    },
+    {
+      "member": "images/1723.jpg",
+      "bytes": 75164,
+      "crc32": "5cd95102",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1723.jpg",
+      "sha256": "19cf1c594ee71ef65a12c2d689f884e7c47b26dd0b8fb18dcd690b43b58d395f",
+      "image_id": "1723"
+    },
+    {
+      "member": "images/2322026.jpg",
+      "bytes": 140195,
+      "crc32": "37044ec1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2322026.jpg",
+      "sha256": "4256834c0cb4f3d00ee72e6692fe9d8653fe6258c3d6627c7ed0a53cfa6caca2",
+      "image_id": "2322026"
+    },
+    {
+      "member": "images/2392742.jpg",
+      "bytes": 135676,
+      "crc32": "27a30d74",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2392742.jpg",
+      "sha256": "975878986236d77ae32276b11f4eb7669b666c2a4314063b0d114154605bbf6b",
+      "image_id": "2392742"
+    },
+    {
+      "member": "images/2397697.jpg",
+      "bytes": 65173,
+      "crc32": "26b21ef8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2397697.jpg",
+      "sha256": "839b0ae47ed013084e209818a92f670c6ff5a0227e15a0a7fb9ed267f30fd541",
+      "image_id": "2397697"
+    },
+    {
+      "member": "images/2380898.jpg",
+      "bytes": 208122,
+      "crc32": "3137fadd",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2380898.jpg",
+      "sha256": "82d0005d691a687f11e61c0a06a8b4c319617dc713e408ff39693b0addf24198",
+      "image_id": "2380898"
+    },
+    {
+      "member": "images/2318261.jpg",
+      "bytes": 115234,
+      "crc32": "b4092174",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2318261.jpg",
+      "sha256": "8388fc7f480751e64f482c48b701144911a1a97da48b93b4c39daad6656d774c",
+      "image_id": "2318261"
+    },
+    {
+      "member": "images/2328496.jpg",
+      "bytes": 88981,
+      "crc32": "154bc68e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2328496.jpg",
+      "sha256": "3f5c70a51d219240c996d284cfa1ecde819b9f17e335b2cdcbde098432c64ca1",
+      "image_id": "2328496"
+    },
+    {
+      "member": "images/2363785.jpg",
+      "bytes": 154041,
+      "crc32": "ec83c79b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2363785.jpg",
+      "sha256": "5b42f881712344788e58dd30ec511b78973dcc16448eaaab603e69231d9371d4",
+      "image_id": "2363785"
+    },
+    {
+      "member": "images/2331224.jpg",
+      "bytes": 130125,
+      "crc32": "93492816",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2331224.jpg",
+      "sha256": "136473741ad87921ba2245d8fcb49dc5ad1932b4854662faac89dd347534d056",
+      "image_id": "2331224"
+    },
+    {
+      "member": "images/2417684.jpg",
+      "bytes": 139154,
+      "crc32": "966baed8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2417684.jpg",
+      "sha256": "b9ddac0d077ae31e8dfb2e3b324702a085fa4bdff93dd45899a392e40cec1c7d",
+      "image_id": "2417684"
+    },
+    {
+      "member": "images/2382787.jpg",
+      "bytes": 127165,
+      "crc32": "e3c88cb5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2382787.jpg",
+      "sha256": "c87fd8976c09e8e466abc875aeb932478496d494365c1656499e9d57b40cd953",
+      "image_id": "2382787"
+    },
+    {
+      "member": "images/2377037.jpg",
+      "bytes": 95891,
+      "crc32": "e61b3dc4",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2377037.jpg",
+      "sha256": "ffbead2994b03b46dc622a4274890379745c1bec659a566f62074f060d09760d",
+      "image_id": "2377037"
+    },
+    {
+      "member": "images/2318810.jpg",
+      "bytes": 121316,
+      "crc32": "3712cfb8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2318810.jpg",
+      "sha256": "9f37554e0a80929b27c376f39b15926dd02e1ae5684c172f37ba3e5e9de673fe",
+      "image_id": "2318810"
+    },
+    {
+      "member": "images/2371593.jpg",
+      "bytes": 42678,
+      "crc32": "5803971a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2371593.jpg",
+      "sha256": "f8522941a2a4b0c945ed8e3c4ba050767c0070750780bd3abe4e27f996d05f50",
+      "image_id": "2371593"
+    },
+    {
+      "member": "images/2330829.jpg",
+      "bytes": 71838,
+      "crc32": "e45833ee",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2330829.jpg",
+      "sha256": "c9193a0df7c0b877db70c964f818b14080aa6827f602b365d87bb91825682922",
+      "image_id": "2330829"
+    },
+    {
+      "member": "images/2376842.jpg",
+      "bytes": 45828,
+      "crc32": "94a64413",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2376842.jpg",
+      "sha256": "3cee1ad30e6e0c7901328929650a4e1ed88ae42a9717f3e623cdf043d6fd906e",
+      "image_id": "2376842"
+    },
+    {
+      "member": "images/2316840.jpg",
+      "bytes": 156647,
+      "crc32": "6e926ca9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2316840.jpg",
+      "sha256": "b0571ecc0355710ad22e9850e099f4aff4eeda5d3183ebde0c89c155eec755cb",
+      "image_id": "2316840"
+    },
+    {
+      "member": "images/2319506.jpg",
+      "bytes": 113514,
+      "crc32": "3b167f8e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2319506.jpg",
+      "sha256": "96b3dce6219147d291c015a9ae48c9499b8d2921d56b74bd4053e7a6ff748827",
+      "image_id": "2319506"
+    },
+    {
+      "member": "images/2341611.jpg",
+      "bytes": 73083,
+      "crc32": "ee5b98b7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2341611.jpg",
+      "sha256": "bfb3fba1f252a187e4ef7437321be281a889a918bfe11f9e29db6459359ef0c5",
+      "image_id": "2341611"
+    },
+    {
+      "member": "images/2359328.jpg",
+      "bytes": 94816,
+      "crc32": "ec8b13de",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2359328.jpg",
+      "sha256": "8ac874f11a29dc46b51d0c953a68eef4529f6fcf77ac964565d2d0edef917d3f",
+      "image_id": "2359328"
+    },
+    {
+      "member": "images/1498.jpg",
+      "bytes": 93499,
+      "crc32": "31c7e962",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1498.jpg",
+      "sha256": "50535fb92a3dced17633358439eb761be1edb82d110b36df32c6caab38594bc8",
+      "image_id": "1498"
+    },
+    {
+      "member": "images/2384254.jpg",
+      "bytes": 185596,
+      "crc32": "631ebd58",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2384254.jpg",
+      "sha256": "2c82c6bbbd07ed5a81841ca17fee2bc5c843a771909a3a91e0a0f800284a93ae",
+      "image_id": "2384254"
+    },
+    {
+      "member": "images/2382001.jpg",
+      "bytes": 161369,
+      "crc32": "c016d589",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2382001.jpg",
+      "sha256": "c390b9139b9061af536a457115aefc0c99e246b1cd148faf34effaa330a197ac",
+      "image_id": "2382001"
+    },
+    {
+      "member": "images/3536.jpg",
+      "bytes": 50563,
+      "crc32": "273ee700",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/3536.jpg",
+      "sha256": "32091ce028afa13319c39bb6939ccc757c33c1a70b665c36e02e41c9dcff445c",
+      "image_id": "3536"
+    },
+    {
+      "member": "images/2416153.jpg",
+      "bytes": 121203,
+      "crc32": "3adb15f9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2416153.jpg",
+      "sha256": "9344c39806eb01d11d8a5d09b4decde9c1db372245fcf5aa5bbcedb98ee1c554",
+      "image_id": "2416153"
+    },
+    {
+      "member": "images/2318738.jpg",
+      "bytes": 113442,
+      "crc32": "1c86ce51",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2318738.jpg",
+      "sha256": "2fb85e0437dc0bbfe6d9f6edaf2a0edbd15c5bbec304363c16eeb2f85c2e0227",
+      "image_id": "2318738"
+    },
+    {
+      "member": "images/2364861.jpg",
+      "bytes": 137292,
+      "crc32": "367cad4b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2364861.jpg",
+      "sha256": "cf697ae537431e99671c052513aaf7bdfb098e74c066215ea6c6a4f8fbb5eeb9",
+      "image_id": "2364861"
+    },
+    {
+      "member": "images/2383614.jpg",
+      "bytes": 147071,
+      "crc32": "df7ae37b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2383614.jpg",
+      "sha256": "f3e39068d893a4aad222ffc98d74e0b1eb595ed47d792f2e45018e8153459959",
+      "image_id": "2383614"
+    },
+    {
+      "member": "images/2349334.jpg",
+      "bytes": 125394,
+      "crc32": "01d8c910",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2349334.jpg",
+      "sha256": "d5f0159eca7113d80e79aded28b63e9f05a2827441cb4bb5f8674fb9e29a762b",
+      "image_id": "2349334"
+    },
+    {
+      "member": "images/2364109.jpg",
+      "bytes": 161737,
+      "crc32": "6b4990bc",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2364109.jpg",
+      "sha256": "e42b48d731643f587c394ff56f06098e52c65eb0bfc86dba97386dc88d02c86b",
+      "image_id": "2364109"
+    },
+    {
+      "member": "images/2335642.jpg",
+      "bytes": 161730,
+      "crc32": "50dddacc",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2335642.jpg",
+      "sha256": "4a1a098f311fb31f18e1f4a407147ee643bdbd4d5a3d430a4bfc8c7839d16fd4",
+      "image_id": "2335642"
+    },
+    {
+      "member": "images/2403109.jpg",
+      "bytes": 145050,
+      "crc32": "dc45275b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2403109.jpg",
+      "sha256": "84ea90ad4583d0d98388b7718b7b150568438c3590fa21b4569c7d5384e19698",
+      "image_id": "2403109"
+    },
+    {
+      "member": "images/1591853.jpg",
+      "bytes": 473120,
+      "crc32": "0f6270fc",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1591853.jpg",
+      "sha256": "fa1f6beadf3b792fce89308fbfa1d09e1b0b10dcfb7f53949bd8e7d0130dca86",
+      "image_id": "1591853"
+    },
+    {
+      "member": "images/2378524.jpg",
+      "bytes": 93610,
+      "crc32": "8420901a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2378524.jpg",
+      "sha256": "d4a4eb4964d67528d3f651601dfdbaf47ca2299211a6dfcb77c925b5d2e526f1",
+      "image_id": "2378524"
+    },
+    {
+      "member": "images/2372858.jpg",
+      "bytes": 253386,
+      "crc32": "19a60bf0",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2372858.jpg",
+      "sha256": "ca3bfd8490abea6990d1f159690a1ecb27549bc2612e251908cbc6da291d4089",
+      "image_id": "2372858"
+    },
+    {
+      "member": "images/2374543.jpg",
+      "bytes": 173007,
+      "crc32": "f91749b0",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2374543.jpg",
+      "sha256": "25ecb2b285a76c8280bcbce3a2646c0d35d5b3c646f64d34bf360434240bd096",
+      "image_id": "2374543"
+    },
+    {
+      "member": "images/2344852.jpg",
+      "bytes": 153445,
+      "crc32": "64c039ec",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2344852.jpg",
+      "sha256": "e9800a111f3a7df09dcae69d18fc461b7221da54b652f50184a80e872cb0484c",
+      "image_id": "2344852"
+    },
+    {
+      "member": "images/2402809.jpg",
+      "bytes": 142526,
+      "crc32": "84a45b1c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2402809.jpg",
+      "sha256": "5623ee2278f0c2fa08da648d0d0dd884b931dcc6556c15e3a026eb5b40f455ad",
+      "image_id": "2402809"
+    },
+    {
+      "member": "images/2370806.jpg",
+      "bytes": 131409,
+      "crc32": "52afd766",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2370806.jpg",
+      "sha256": "849fd848e5281957ccfc5de7c96b94715f451d4ee604e5d7b230b668ab4027da",
+      "image_id": "2370806"
+    },
+    {
+      "member": "images/2354301.jpg",
+      "bytes": 247681,
+      "crc32": "08149cee",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2354301.jpg",
+      "sha256": "56e68bd6341e3e0765340db1a55ae2122976f55bf76979e96ecb8bc8bb35277a",
+      "image_id": "2354301"
+    },
+    {
+      "member": "images/2385865.jpg",
+      "bytes": 166639,
+      "crc32": "eb2af7b2",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2385865.jpg",
+      "sha256": "32835e6976564a8ab8fd3acc012df4b0a7d70d53a79c0ddb3043291cf327a47a",
+      "image_id": "2385865"
+    },
+    {
+      "member": "images/2367683.jpg",
+      "bytes": 171920,
+      "crc32": "82213f2c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2367683.jpg",
+      "sha256": "ec5f6098d87e6e580c5194f06694b61d6475645875e97acfcaaae35879a6e46e",
+      "image_id": "2367683"
+    },
+    {
+      "member": "images/2317688.jpg",
+      "bytes": 146394,
+      "crc32": "413ab6d6",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2317688.jpg",
+      "sha256": "9dedea32ab768e08022e8e67ee9e97bd9b1742d7eb401fdee1cf1b4d2a5ff2ef",
+      "image_id": "2317688"
+    },
+    {
+      "member": "images/2326502.jpg",
+      "bytes": 182393,
+      "crc32": "c9dcf457",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2326502.jpg",
+      "sha256": "058ed8b9e316fe8d5e62c2ab8a9a44a53cf24dd08414aedd9642908646545601",
+      "image_id": "2326502"
+    },
+    {
+      "member": "images/2381903.jpg",
+      "bytes": 142643,
+      "crc32": "944f3b69",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2381903.jpg",
+      "sha256": "dfcccb6c01124e2449f4a5202c5112b02eba750546bfa7f286d45cd1ba447a72",
+      "image_id": "2381903"
+    },
+    {
+      "member": "images/2400299.jpg",
+      "bytes": 105858,
+      "crc32": "22fc5d4d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2400299.jpg",
+      "sha256": "9899e1339cbe96dbd8d2b77ad7591e4b968a0ccf98464e908d5be56af1824d00",
+      "image_id": "2400299"
+    },
+    {
+      "member": "images/2315598.jpg",
+      "bytes": 142343,
+      "crc32": "e101da73",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2315598.jpg",
+      "sha256": "af5baaa67566f04c8a2db134e5be7e071bfe2d27702c26ef0abef64ede8e0eb0",
+      "image_id": "2315598"
+    },
+    {
+      "member": "images/2398398.jpg",
+      "bytes": 67180,
+      "crc32": "79786643",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2398398.jpg",
+      "sha256": "499a99dec07bc9867f91df378402b147d79fef31adbf009098c1857b2ccdf3e9",
+      "image_id": "2398398"
+    },
+    {
+      "member": "images/2365785.jpg",
+      "bytes": 114422,
+      "crc32": "66a1ea08",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2365785.jpg",
+      "sha256": "d654c9bcd316ccdfe0e92f0d2a0f61ca0b2c9f6223f686664f2de0a3eff5b1e7",
+      "image_id": "2365785"
+    },
+    {
+      "member": "images/2328395.jpg",
+      "bytes": 117861,
+      "crc32": "46782079",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2328395.jpg",
+      "sha256": "b55da0f6817716545290f744c5c9eab360135e08b59f66aed8e5db53cc1bf159",
+      "image_id": "2328395"
+    },
+    {
+      "member": "images/2387357.jpg",
+      "bytes": 107006,
+      "crc32": "abcf24eb",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2387357.jpg",
+      "sha256": "ce9a740f6f017717519927b039e32feef366e49afb79387852a375e85ef89b88",
+      "image_id": "2387357"
+    },
+    {
+      "member": "images/713655.jpg",
+      "bytes": 335835,
+      "crc32": "2e0a12e7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/713655.jpg",
+      "sha256": "583d4feb28a5352d26f262525fcdf990c1a2d970419c6d551279aad99f428795",
+      "image_id": "713655"
+    },
+    {
+      "member": "images/2355262.jpg",
+      "bytes": 123189,
+      "crc32": "f2f3cad7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2355262.jpg",
+      "sha256": "782739a3aa070bbd8e7eecce116945f786ebf4f221a88b97e61639fab4a494a0",
+      "image_id": "2355262"
+    },
+    {
+      "member": "images/2331194.jpg",
+      "bytes": 105749,
+      "crc32": "9ef6cfa6",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2331194.jpg",
+      "sha256": "5b178e8ba749a7cc3f768a7563d85594504d9504e70bfa140ffa70697b7db1a1",
+      "image_id": "2331194"
+    },
+    {
+      "member": "images/2346161.jpg",
+      "bytes": 137633,
+      "crc32": "a6c25ba4",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2346161.jpg",
+      "sha256": "e513660d0ff6f7de7c92f433df134b25d26bba078fdf492f6594843a6a223d58",
+      "image_id": "2346161"
+    },
+    {
+      "member": "images/2394152.jpg",
+      "bytes": 174211,
+      "crc32": "63585300",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2394152.jpg",
+      "sha256": "e49869c24b197024f55adaaf0aed47cc091b13081365bbc99b07515abf6f2586",
+      "image_id": "2394152"
+    },
+    {
+      "member": "images/2337130.jpg",
+      "bytes": 154839,
+      "crc32": "7de92b5d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2337130.jpg",
+      "sha256": "60d7390e477a52b70c06e8d8a2b11eee170c002b315943fe7ac9d18bd279d492",
+      "image_id": "2337130"
+    },
+    {
+      "member": "images/285728.jpg",
+      "bytes": 502920,
+      "crc32": "329ae9b0",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/285728.jpg",
+      "sha256": "96ce4081486c7e70bd22f984df92d6cf6ccfa5a933b04aa47579b5bbb133447f",
+      "image_id": "285728"
+    },
+    {
+      "member": "images/3826.jpg",
+      "bytes": 82556,
+      "crc32": "ce084c0c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/3826.jpg",
+      "sha256": "04e839cfcf4a238e6d5c127dc5424b1cd50e8f00a412f9131be98a381526a1c4",
+      "image_id": "3826"
+    },
+    {
+      "member": "images/2373862.jpg",
+      "bytes": 88946,
+      "crc32": "683fda51",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2373862.jpg",
+      "sha256": "1ed9749713525be2abc9269e7762fd48d18bf4ad0f03689d076d0d838139d382",
+      "image_id": "2373862"
+    },
+    {
+      "member": "images/2417395.jpg",
+      "bytes": 149430,
+      "crc32": "3444a311",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2417395.jpg",
+      "sha256": "758a7bec66af2ad0650ec0874527a25ed826cf6fb831f46abb7ceed398dbf199",
+      "image_id": "2417395"
+    },
+    {
+      "member": "images/2410567.jpg",
+      "bytes": 68286,
+      "crc32": "4b49cc00",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2410567.jpg",
+      "sha256": "9badab75d27003979ee12161af55b4b28174a8dceaf0aac6994dfb73a7a8f3ca",
+      "image_id": "2410567"
+    },
+    {
+      "member": "images/2357683.jpg",
+      "bytes": 114235,
+      "crc32": "3f5b4c3b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2357683.jpg",
+      "sha256": "cd1da4e4935156b5d09807b697162bc15e096123dcddd0bdab225616124a93bd",
+      "image_id": "2357683"
+    },
+    {
+      "member": "images/2346536.jpg",
+      "bytes": 128518,
+      "crc32": "28a30409",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2346536.jpg",
+      "sha256": "c4e13306d1812877eaf3f215d910d3b6e2274ae3037147c9cb90066d9a51d9fe",
+      "image_id": "2346536"
+    },
+    {
+      "member": "images/2411098.jpg",
+      "bytes": 172159,
+      "crc32": "2c6e76df",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2411098.jpg",
+      "sha256": "a03ba1cca75538a023d2d1b1c60b596e24900d917729697e6d37c441ad4fa364",
+      "image_id": "2411098"
+    },
+    {
+      "member": "images/2322673.jpg",
+      "bytes": 144528,
+      "crc32": "1f94c101",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2322673.jpg",
+      "sha256": "59eeb3852251dbfd7a6b8bb448ca5b5c0aba812beab553a4c7949250ef2cf90f",
+      "image_id": "2322673"
+    },
+    {
+      "member": "images/3381.jpg",
+      "bytes": 52934,
+      "crc32": "273cb213",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/3381.jpg",
+      "sha256": "9bd5dd1412a7bbbba3bd7d6ffa95d0797472d31fcc46d33000d99a117dd304f1",
+      "image_id": "3381"
+    },
+    {
+      "member": "images/2393273.jpg",
+      "bytes": 54088,
+      "crc32": "cc53a470",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2393273.jpg",
+      "sha256": "f7417e5c561e2586a97f2ac8c168ed0716991caf385e9145f2e2018e8a215b7a",
+      "image_id": "2393273"
+    },
+    {
+      "member": "images/2395204.jpg",
+      "bytes": 129422,
+      "crc32": "536d41ee",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2395204.jpg",
+      "sha256": "d0e001666a1e3ad1787efc6ae06825f7e9f1984858ab4a906277ffe5d50bd360",
+      "image_id": "2395204"
+    },
+    {
+      "member": "images/2414682.jpg",
+      "bytes": 87517,
+      "crc32": "5d6c4475",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2414682.jpg",
+      "sha256": "e3fff3eab744eec54186194aae2930c6bf5ad7a541aab38d96849cb160c97e21",
+      "image_id": "2414682"
+    },
+    {
+      "member": "images/2372402.jpg",
+      "bytes": 128283,
+      "crc32": "0eee9298",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2372402.jpg",
+      "sha256": "b42ac8729c505eb8742594af617e26a372e551d54968c667109a24367b1f9272",
+      "image_id": "2372402"
+    },
+    {
+      "member": "images/2404711.jpg",
+      "bytes": 98550,
+      "crc32": "997c3377",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2404711.jpg",
+      "sha256": "2bcf70e5ab928f5d75827382fc8fcd3a7bba860da0e176614b3bfb6dff67d64b",
+      "image_id": "2404711"
+    },
+    {
+      "member": "images/2376039.jpg",
+      "bytes": 162459,
+      "crc32": "62432dab",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2376039.jpg",
+      "sha256": "ccf20ed2f5c9655b98b6928593bf7f753430370a6e81af4a48332e6d8f946ea0",
+      "image_id": "2376039"
+    },
+    {
+      "member": "images/2407245.jpg",
+      "bytes": 116892,
+      "crc32": "b610972e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2407245.jpg",
+      "sha256": "ff24a2fede855120d1cdc41617772b9c9566656c2e16922d43a43c1b8162232e",
+      "image_id": "2407245"
+    },
+    {
+      "member": "images/2328674.jpg",
+      "bytes": 24601,
+      "crc32": "813d3d5e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2328674.jpg",
+      "sha256": "892a49f00e784f978defad39a23af6d82467fba0672b22294c3dcf1491054258",
+      "image_id": "2328674"
+    },
+    {
+      "member": "images/150495.jpg",
+      "bytes": 215525,
+      "crc32": "0d719ac7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/150495.jpg",
+      "sha256": "ad31d40263fa709d4903bccf5ebb578a37f36321137f9cc21c5e11c125c32a24",
+      "image_id": "150495"
+    },
+    {
+      "member": "images/2355007.jpg",
+      "bytes": 83818,
+      "crc32": "859b2ed0",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2355007.jpg",
+      "sha256": "495fec02e75468660794965bc4a48991a1d23ed96dff53edba821823b5058f02",
+      "image_id": "2355007"
+    },
+    {
+      "member": "images/2360005.jpg",
+      "bytes": 134133,
+      "crc32": "109234bd",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2360005.jpg",
+      "sha256": "6d976b851ba35d65f6bc8513937cabada382938ba88807906811d34a0f6fb918",
+      "image_id": "2360005"
+    },
+    {
+      "member": "images/2406473.jpg",
+      "bytes": 174568,
+      "crc32": "2b99495b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2406473.jpg",
+      "sha256": "a5a1c8d5e43845a3f6cefebef42c984b2dcbd711f9905e10461140b64caadc5a",
+      "image_id": "2406473"
+    },
+    {
+      "member": "images/2352159.jpg",
+      "bytes": 127852,
+      "crc32": "65fcb236",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2352159.jpg",
+      "sha256": "863c54712bc0ed79ba69fca673dd3dd5b728e83871fb043f0c109b201f3e2a37",
+      "image_id": "2352159"
+    },
+    {
+      "member": "images/2332614.jpg",
+      "bytes": 66280,
+      "crc32": "315d7a2a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2332614.jpg",
+      "sha256": "3857b5a138d4aebaa01ce270364ba708a466fd55ce8d8b20a25847928488130d",
+      "image_id": "2332614"
+    },
+    {
+      "member": "images/2338447.jpg",
+      "bytes": 111316,
+      "crc32": "22184034",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2338447.jpg",
+      "sha256": "cb26a762789bdd3da712a736812440a6decaa36ee21b7e20b5ab81f6135495ff",
+      "image_id": "2338447"
+    },
+    {
+      "member": "images/2345290.jpg",
+      "bytes": 77506,
+      "crc32": "ad529d58",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2345290.jpg",
+      "sha256": "89474dc5e10d33d12ceae6db96c1be0a4a47b0761234749995b495fb7c99f07b",
+      "image_id": "2345290"
+    },
+    {
+      "member": "images/2396640.jpg",
+      "bytes": 100920,
+      "crc32": "74d8cab6",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2396640.jpg",
+      "sha256": "060e0d1befb8d3e2a2f170915e86246fc0653baf38e1f9a4011dd4ceafcf8360",
+      "image_id": "2396640"
+    },
+    {
+      "member": "images/2367190.jpg",
+      "bytes": 95876,
+      "crc32": "d3980a29",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2367190.jpg",
+      "sha256": "47263c3d5179034a8beedfa9dd439495796207fd7f6ef969f100c3141dcce10d",
+      "image_id": "2367190"
+    },
+    {
+      "member": "images/2359166.jpg",
+      "bytes": 147401,
+      "crc32": "8166667f",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2359166.jpg",
+      "sha256": "e098970d8cda4decf8824277cbd88bf42d6676136034d7b7f900c8a29ea874c9",
+      "image_id": "2359166"
+    },
+    {
+      "member": "images/2402655.jpg",
+      "bytes": 98636,
+      "crc32": "a85933c8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2402655.jpg",
+      "sha256": "44dc4befb5570398e15ee05d9a9199eac1b6352eecbb6599c6219d5f450a6242",
+      "image_id": "2402655"
+    },
+    {
+      "member": "images/2331354.jpg",
+      "bytes": 115255,
+      "crc32": "4a800442",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2331354.jpg",
+      "sha256": "1971c9e82a91ebf498de80b6097136b95ea8cd495d3b3f45756e5ed32398c60a",
+      "image_id": "2331354"
+    },
+    {
+      "member": "images/2331490.jpg",
+      "bytes": 236788,
+      "crc32": "158535f8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2331490.jpg",
+      "sha256": "10be48367e24a0e4c5acddc9350f62a1e126ab2e9440f158a8023354873a1d80",
+      "image_id": "2331490"
+    },
+    {
+      "member": "images/2416928.jpg",
+      "bytes": 44646,
+      "crc32": "940fec73",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2416928.jpg",
+      "sha256": "c14231ca76f4b7df706f9695aba6034ecd3e540b741ac5246e84fe4362a7d12e",
+      "image_id": "2416928"
+    },
+    {
+      "member": "images/2398287.jpg",
+      "bytes": 127256,
+      "crc32": "77cc3e6e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2398287.jpg",
+      "sha256": "d793ea827e77f9a600b5203bccbcb6b2892c189e118107c12e9f0dcb52ca2370",
+      "image_id": "2398287"
+    },
+    {
+      "member": "images/2408048.jpg",
+      "bytes": 136651,
+      "crc32": "6a0b8653",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2408048.jpg",
+      "sha256": "93cd9b0be88b127c896912c09e180fedb4096c31ae76a6dbf143e03529ba2e2b",
+      "image_id": "2408048"
+    },
+    {
+      "member": "images/2348236.jpg",
+      "bytes": 110881,
+      "crc32": "c6e4906e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2348236.jpg",
+      "sha256": "2569a782c35228b2fc8cf81607d48883c96149b81f73605f51638df8dc483f4e",
+      "image_id": "2348236"
+    },
+    {
+      "member": "images/2369002.jpg",
+      "bytes": 179230,
+      "crc32": "f70a92a3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2369002.jpg",
+      "sha256": "ab9aba49bd025e596293b24b15c6a21a5fd569e5eb2d514bb104e2b0e59ec3b4",
+      "image_id": "2369002"
+    },
+    {
+      "member": "images/2379457.jpg",
+      "bytes": 37968,
+      "crc32": "56c1f5dc",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2379457.jpg",
+      "sha256": "2d618a6e839a72a41edeb1e459dabc7074048f39b04e0c2a7aff4a42c454a0b1",
+      "image_id": "2379457"
+    },
+    {
+      "member": "images/2388788.jpg",
+      "bytes": 103893,
+      "crc32": "d49665be",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2388788.jpg",
+      "sha256": "7d3beae4638edd4d9c0e10aac5387f7aa04780af46dad5e6910202d7a79e84da",
+      "image_id": "2388788"
+    },
+    {
+      "member": "images/2328196.jpg",
+      "bytes": 129701,
+      "crc32": "699cae06",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2328196.jpg",
+      "sha256": "2ab7bc29d0f5ee6476f734dd48610af03f22cb7423f2837932e55a81f747bed5",
+      "image_id": "2328196"
+    },
+    {
+      "member": "images/2363706.jpg",
+      "bytes": 130670,
+      "crc32": "6e57c16a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2363706.jpg",
+      "sha256": "a5d295ebea850c01a7375d726728839af6a20c7a6ba86784106071de1fc481f9",
+      "image_id": "2363706"
+    },
+    {
+      "member": "images/2379179.jpg",
+      "bytes": 176789,
+      "crc32": "faf120da",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2379179.jpg",
+      "sha256": "93ccbe625fd27130d764a6c714806a771469f4e25ede1aa6bf72e4d84f096355",
+      "image_id": "2379179"
+    },
+    {
+      "member": "images/1761.jpg",
+      "bytes": 80770,
+      "crc32": "130a95d3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1761.jpg",
+      "sha256": "00151bc4909b158149494deb7a5ec109516e3607d302211b04cd8e69fe7d7027",
+      "image_id": "1761"
+    },
+    {
+      "member": "images/2342674.jpg",
+      "bytes": 117979,
+      "crc32": "960c34c0",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2342674.jpg",
+      "sha256": "6fe084a002f04b7d9f69d2667fa409de50c0d0b514bd3107f66393f0a713021b",
+      "image_id": "2342674"
+    },
+    {
+      "member": "images/2346857.jpg",
+      "bytes": 135397,
+      "crc32": "22005839",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2346857.jpg",
+      "sha256": "f623f29146c51f22a1b2d208d1e21bba76d06a6ed1914954136b7f870a04237f",
+      "image_id": "2346857"
+    },
+    {
+      "member": "images/2377682.jpg",
+      "bytes": 138449,
+      "crc32": "cba00115",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2377682.jpg",
+      "sha256": "90c61e24ef65dcd92e18d386fb482825a95889838c1df95037089933f7e23244",
+      "image_id": "2377682"
+    },
+    {
+      "member": "images/2414662.jpg",
+      "bytes": 165253,
+      "crc32": "0fd50057",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2414662.jpg",
+      "sha256": "1861e8d8134b7b3703a25bc21c79f44bd8f12f33c3b2c5ebf1558c692c59de87",
+      "image_id": "2414662"
+    },
+    {
+      "member": "images/2389662.jpg",
+      "bytes": 99273,
+      "crc32": "6ca386fb",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2389662.jpg",
+      "sha256": "211e5126bc10c5b396f56372bb17d06d2ddb3d5dc6021f2219b193861ba3d94a",
+      "image_id": "2389662"
+    },
+    {
+      "member": "images/2387312.jpg",
+      "bytes": 175605,
+      "crc32": "3e9904af",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2387312.jpg",
+      "sha256": "720ac5b32030130adf159d56ba22dec568c4cbe035453759c4dec2afc0e89d5c",
+      "image_id": "2387312"
+    },
+    {
+      "member": "images/2388811.jpg",
+      "bytes": 188438,
+      "crc32": "20cc01b7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2388811.jpg",
+      "sha256": "f0be5e7eaa6380fc0336ea5be23d0de5f3f4bf28d3c0a3f43185db9f98f89133",
+      "image_id": "2388811"
+    },
+    {
+      "member": "images/2402403.jpg",
+      "bytes": 112101,
+      "crc32": "31e7e9e6",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2402403.jpg",
+      "sha256": "9b23b6aade8a8a9dada01c643f03ab738a93a2c4c6f5b95f68faa26a22756ed3",
+      "image_id": "2402403"
+    },
+    {
+      "member": "images/2365929.jpg",
+      "bytes": 152574,
+      "crc32": "09564956",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2365929.jpg",
+      "sha256": "c12b44ae1b7be55d3b2972f284132c8437f6374d13df1505ab80f744694ecc7d",
+      "image_id": "2365929"
+    },
+    {
+      "member": "images/2411855.jpg",
+      "bytes": 114465,
+      "crc32": "156a967a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2411855.jpg",
+      "sha256": "f73c9133e9adc4b8d0f1220d5b48bee9290b96fb8b0f4a95df1a5eb672ba805a",
+      "image_id": "2411855"
+    },
+    {
+      "member": "images/1526.jpg",
+      "bytes": 50954,
+      "crc32": "315337a1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1526.jpg",
+      "sha256": "574b2bfcf385b912ad9c3c601cb6c69d215ae48a2a918ca6cac8dddf4df402b5",
+      "image_id": "1526"
+    },
+    {
+      "member": "images/1591920.jpg",
+      "bytes": 406844,
+      "crc32": "f941f442",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1591920.jpg",
+      "sha256": "71ed76e9e6db22160036776f0c31ab82dc956ff9a4a234fe3b24442c1f92b949",
+      "image_id": "1591920"
+    },
+    {
+      "member": "images/2414912.jpg",
+      "bytes": 145966,
+      "crc32": "269ae827",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2414912.jpg",
+      "sha256": "031ca3b0a966423b0fbf8944fa4256ab31b52ff22a8dd33877f725cde9417713",
+      "image_id": "2414912"
+    },
+    {
+      "member": "images/2318581.jpg",
+      "bytes": 141093,
+      "crc32": "5db68fc8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2318581.jpg",
+      "sha256": "9533143f97acec32c578d51c04ca756af926d05a8d97feb58eb5b1481c58489b",
+      "image_id": "2318581"
+    },
+    {
+      "member": "images/2346673.jpg",
+      "bytes": 194001,
+      "crc32": "327675ec",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2346673.jpg",
+      "sha256": "4a06c0f3017241a214eda6ff09b0a9e3ea681323eb64c9bd1691ec310a4a7e11",
+      "image_id": "2346673"
+    },
+    {
+      "member": "images/2337523.jpg",
+      "bytes": 129729,
+      "crc32": "2f35f3a8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2337523.jpg",
+      "sha256": "96377b2a60f01fa2ff76286e2843dafa55e930710ce259b51dc3fc913eb8eff1",
+      "image_id": "2337523"
+    },
+    {
+      "member": "images/2328249.jpg",
+      "bytes": 141677,
+      "crc32": "08731e38",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2328249.jpg",
+      "sha256": "d3a82bd525b24ec3e9b5f251b503e0aea8740501a70f21763b152ec801e2f640",
+      "image_id": "2328249"
+    },
+    {
+      "member": "images/2382258.jpg",
+      "bytes": 120253,
+      "crc32": "74da22e2",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2382258.jpg",
+      "sha256": "55507cc66fca70f5907c36864b212d8026c40bf2f10c2ddeac766a84fbe05c02",
+      "image_id": "2382258"
+    },
+    {
+      "member": "images/2409066.jpg",
+      "bytes": 54314,
+      "crc32": "cdac09a8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2409066.jpg",
+      "sha256": "33da29034be34e4d41e29ea056786320fb3fbd7eb2cc5b1c373ecccaf46b7411",
+      "image_id": "2409066"
+    },
+    {
+      "member": "images/2340375.jpg",
+      "bytes": 137297,
+      "crc32": "42255785",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2340375.jpg",
+      "sha256": "fce2d840ec539055f70b01797a61c1d6b5bed37c9bb9aa4106ca84b56d27dab4",
+      "image_id": "2340375"
+    },
+    {
+      "member": "images/2394367.jpg",
+      "bytes": 114076,
+      "crc32": "9eea1bfe",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2394367.jpg",
+      "sha256": "bdee3ed45c74a38ef502b8f9c7a8912b59e46aa787adb21f41e2c75813a925d3",
+      "image_id": "2394367"
+    },
+    {
+      "member": "images/2376544.jpg",
+      "bytes": 106418,
+      "crc32": "cbb1744b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2376544.jpg",
+      "sha256": "937275f196d234f3a0fa1ba76b6a6bcbb0d9f5f3121536952cddaffbf6ca001d",
+      "image_id": "2376544"
+    },
+    {
+      "member": "images/2389800.jpg",
+      "bytes": 331315,
+      "crc32": "e91e421f",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2389800.jpg",
+      "sha256": "41057ad7ede6afdcf69dd28802f9b0d7f67c59397a92c061550a5b5baa57ec76",
+      "image_id": "2389800"
+    },
+    {
+      "member": "images/2383630.jpg",
+      "bytes": 181254,
+      "crc32": "c6ead619",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2383630.jpg",
+      "sha256": "91e2523ef41a0e3891bea75901a41e648975f63b2b66f53398a4d43b78b20e43",
+      "image_id": "2383630"
+    },
+    {
+      "member": "images/2374264.jpg",
+      "bytes": 289842,
+      "crc32": "fd530686",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2374264.jpg",
+      "sha256": "fb993a096bcb13e829e36e853aceafa8e8c5124b96d98fbab0cac4ca23631fdf",
+      "image_id": "2374264"
+    },
+    {
+      "member": "images/2357469.jpg",
+      "bytes": 77810,
+      "crc32": "5de3cb41",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2357469.jpg",
+      "sha256": "f8369cdae7df4e41245fb4408fd6ddc8e66b4a34a3eb68cd2204d58ee6519cd6",
+      "image_id": "2357469"
+    },
+    {
+      "member": "images/2394089.jpg",
+      "bytes": 100757,
+      "crc32": "17694999",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2394089.jpg",
+      "sha256": "3924234e7e475dfc33422aa4d8c237f166b24357fd8be08f37d84863512befda",
+      "image_id": "2394089"
+    },
+    {
+      "member": "images/2352988.jpg",
+      "bytes": 133482,
+      "crc32": "40cd1968",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2352988.jpg",
+      "sha256": "c3f9cb7ed31c3fbdbe2dd16af0ef623497d158749e2b7988d93f35c084fdcd4f",
+      "image_id": "2352988"
+    },
+    {
+      "member": "images/2321163.jpg",
+      "bytes": 161118,
+      "crc32": "c5e2a284",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2321163.jpg",
+      "sha256": "5845978b51b4d7a3458f47c5904822dc49e2566c85fe490923a71d2144e06189",
+      "image_id": "2321163"
+    },
+    {
+      "member": "images/2324014.jpg",
+      "bytes": 45243,
+      "crc32": "75075ce9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2324014.jpg",
+      "sha256": "53ec617466bea409872e509943dc19bf83e65ceb5aea51a76cec96e65b14ce79",
+      "image_id": "2324014"
+    },
+    {
+      "member": "images/2339145.jpg",
+      "bytes": 78303,
+      "crc32": "f74bc4b5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2339145.jpg",
+      "sha256": "79a383867c41009d590d7cb5c53dc7b9462554400b4c3ce48fd3dad021c8e667",
+      "image_id": "2339145"
+    },
+    {
+      "member": "images/2320199.jpg",
+      "bytes": 83261,
+      "crc32": "d24a270b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2320199.jpg",
+      "sha256": "5cfbffdb2cc69a0474d45bcecbb723544af110cd20b9ff2f5735829015416a19",
+      "image_id": "2320199"
+    },
+    {
+      "member": "images/2389643.jpg",
+      "bytes": 165713,
+      "crc32": "2ffbad08",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2389643.jpg",
+      "sha256": "ab428a9ee928d2bd5b4140edd75788567bc4b28a45df55118018c54517ed1df1",
+      "image_id": "2389643"
+    },
+    {
+      "member": "images/2364978.jpg",
+      "bytes": 112455,
+      "crc32": "36df09ca",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2364978.jpg",
+      "sha256": "6282ba2a008f8ad907043d574a745c27db2bf8e885ea25a71ab9d3ed49adcead",
+      "image_id": "2364978"
+    },
+    {
+      "member": "images/2324591.jpg",
+      "bytes": 122037,
+      "crc32": "67aa8184",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2324591.jpg",
+      "sha256": "0d93115e39da347280dd2299817ec802badb4419f8f525c96fad45afc25998a8",
+      "image_id": "2324591"
+    },
+    {
+      "member": "images/1159711.jpg",
+      "bytes": 236901,
+      "crc32": "b1babda4",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1159711.jpg",
+      "sha256": "5d21bb0eb1311d00b19261ad9d5150d96bdbb7fd19ac7b41714da1c7bb9c8895",
+      "image_id": "1159711"
+    },
+    {
+      "member": "images/2085.jpg",
+      "bytes": 86577,
+      "crc32": "f82c77bf",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2085.jpg",
+      "sha256": "541d79fdf8d74baed57e33078e70febc9a0f41838063a9cec6a9850ef37177f3",
+      "image_id": "2085"
+    },
+    {
+      "member": "images/2403141.jpg",
+      "bytes": 140938,
+      "crc32": "8f8842c5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2403141.jpg",
+      "sha256": "1c21ff026356422c67a7fa41cd49fd2cb39a7ae5564be134b235406e874df895",
+      "image_id": "2403141"
+    },
+    {
+      "member": "images/2320773.jpg",
+      "bytes": 105143,
+      "crc32": "27e82e8e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2320773.jpg",
+      "sha256": "d0ecf7b86f4ed27e0ed690a48d8036882d6639bbd2b360ea3b6c80ab566bce13",
+      "image_id": "2320773"
+    },
+    {
+      "member": "images/2322800.jpg",
+      "bytes": 96811,
+      "crc32": "c2011f48",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2322800.jpg",
+      "sha256": "c012a66b9e851ad82372e7bb552f821355b4943ab975581f33b0413842ecba6b",
+      "image_id": "2322800"
+    },
+    {
+      "member": "images/2391685.jpg",
+      "bytes": 117655,
+      "crc32": "e512973b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2391685.jpg",
+      "sha256": "856f277bca672c6f3c803fe72161da25aa2ff467ed789af7edb11c894d5f9409",
+      "image_id": "2391685"
+    },
+    {
+      "member": "images/2333401.jpg",
+      "bytes": 173716,
+      "crc32": "05957850",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2333401.jpg",
+      "sha256": "d22d3f56c94907548cbe9fa0931ec4ef111480463aef8d59997ed8162cb35a16",
+      "image_id": "2333401"
+    },
+    {
+      "member": "images/2370523.jpg",
+      "bytes": 70892,
+      "crc32": "9ac94732",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2370523.jpg",
+      "sha256": "ec6a9473a92419de6242084b46415d3e001dde2d65c8027b179ebcb23ac31e52",
+      "image_id": "2370523"
+    },
+    {
+      "member": "images/2391197.jpg",
+      "bytes": 120515,
+      "crc32": "af506c42",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2391197.jpg",
+      "sha256": "a5360775a2c7264c6df076d64d1f95c7738dbfa3dba8556ca3376ebff690b438",
+      "image_id": "2391197"
+    },
+    {
+      "member": "images/2374121.jpg",
+      "bytes": 169610,
+      "crc32": "4ebc81e5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2374121.jpg",
+      "sha256": "f6347d29b0435116bd7f6d9201d6e98149806de76cc3418d503436c048ea74b7",
+      "image_id": "2374121"
+    },
+    {
+      "member": "images/2359779.jpg",
+      "bytes": 206966,
+      "crc32": "d9d86ed3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2359779.jpg",
+      "sha256": "91a0eeb05a5b8e160ffffff30712af3c89b3e73ab49daa6b6b441ab670bc07e7",
+      "image_id": "2359779"
+    },
+    {
+      "member": "images/2344798.jpg",
+      "bytes": 188419,
+      "crc32": "45a43bb9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2344798.jpg",
+      "sha256": "ca1ca6302a36ac24916dbc84309056250136b4aad4a670f5e31a550bd9ac9e91",
+      "image_id": "2344798"
+    },
+    {
+      "member": "images/2318163.jpg",
+      "bytes": 140521,
+      "crc32": "ac1de628",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2318163.jpg",
+      "sha256": "2affbaf154213e28564434cbb012e26760ed6c35a691d1f6c918c3b7f7f54783",
+      "image_id": "2318163"
+    },
+    {
+      "member": "images/2409147.jpg",
+      "bytes": 165889,
+      "crc32": "1ffef21b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2409147.jpg",
+      "sha256": "ed077a29582289db4cc25f0580bd8d586729ae84f3368b7b502f645a72eb5f33",
+      "image_id": "2409147"
+    },
+    {
+      "member": "images/2353322.jpg",
+      "bytes": 171131,
+      "crc32": "240a09ae",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2353322.jpg",
+      "sha256": "9197dbb1cadc3dc1642e24a739c01de7fdf0e2e8cef0f12812ddaac9c22cdda0",
+      "image_id": "2353322"
+    },
+    {
+      "member": "images/2411655.jpg",
+      "bytes": 187447,
+      "crc32": "51376b90",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2411655.jpg",
+      "sha256": "c067a16ab62ae8e09d621a17e747429cf0b05ddc149c4cfc48026e6e741e6de4",
+      "image_id": "2411655"
+    },
+    {
+      "member": "images/2379841.jpg",
+      "bytes": 56457,
+      "crc32": "aa8b8744",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2379841.jpg",
+      "sha256": "68b5aad9da5c2ceb840ed17a3a7003c24ffe87ce353cc4e414e0d61027d62028",
+      "image_id": "2379841"
+    },
+    {
+      "member": "images/2386495.jpg",
+      "bytes": 94903,
+      "crc32": "6e98ed6e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2386495.jpg",
+      "sha256": "2c2863493141920baa6b02076fdb929ac0ea1fd0e6aa65a01da5aef9c2596412",
+      "image_id": "2386495"
+    },
+    {
+      "member": "images/2354201.jpg",
+      "bytes": 88311,
+      "crc32": "c0dac1af",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2354201.jpg",
+      "sha256": "85ee117cebe1422b615a6e711cf5d490d2b72e9ffae681487b7e3c9e6c57e26f",
+      "image_id": "2354201"
+    },
+    {
+      "member": "images/2323964.jpg",
+      "bytes": 123836,
+      "crc32": "f02e024b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2323964.jpg",
+      "sha256": "3f78945ac26989b7e8c8524d0b0205a245da5e6f7334c7755138fb72160aaefe",
+      "image_id": "2323964"
+    },
+    {
+      "member": "images/2391333.jpg",
+      "bytes": 127592,
+      "crc32": "25ec3f14",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2391333.jpg",
+      "sha256": "64279846c4eab73e5e01ae34aae515033bdd18851096742a3cc5a44df9c8196e",
+      "image_id": "2391333"
+    },
+    {
+      "member": "images/2387623.jpg",
+      "bytes": 141684,
+      "crc32": "5b28e17f",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2387623.jpg",
+      "sha256": "b767b5af8dabb05c377ba737b86feedc28435c392e9a4901f9d1b6315ccab927",
+      "image_id": "2387623"
+    },
+    {
+      "member": "images/2352611.jpg",
+      "bytes": 101888,
+      "crc32": "5ab99844",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2352611.jpg",
+      "sha256": "2eb25f16db17276f172534f9d0f07e32c7afc8291aff19d1d58a4b703babd2dd",
+      "image_id": "2352611"
+    },
+    {
+      "member": "images/2417729.jpg",
+      "bytes": 154710,
+      "crc32": "723b6e77",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2417729.jpg",
+      "sha256": "1eae8237caf35e8b3193d9fa319ad2bad4962878813976fcd1ab7b1ea233da78",
+      "image_id": "2417729"
+    },
+    {
+      "member": "images/1592751.jpg",
+      "bytes": 508883,
+      "crc32": "d6080ffc",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1592751.jpg",
+      "sha256": "020adecaadcdc61b001329928779af5f3ad23ba3211378626504c9ea4472d2f2",
+      "image_id": "1592751"
+    },
+    {
+      "member": "images/2380261.jpg",
+      "bytes": 94086,
+      "crc32": "1dec40e4",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2380261.jpg",
+      "sha256": "f71a97892fe24ae09b41949fd8defd65c50279505d955eb53087bc4d6e938271",
+      "image_id": "2380261"
+    },
+    {
+      "member": "images/2327269.jpg",
+      "bytes": 94442,
+      "crc32": "058b843c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2327269.jpg",
+      "sha256": "d038dcc23a1ee2c5e02bff87fd0632e935cb718c08ebefcd7580ee66fbb79083",
+      "image_id": "2327269"
+    },
+    {
+      "member": "images/2363597.jpg",
+      "bytes": 156336,
+      "crc32": "706e9a7a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2363597.jpg",
+      "sha256": "6b6ed242a95fd1ca8c8ae58fadc30619458739463f14e18e3f9543df3fd37e13",
+      "image_id": "2363597"
+    },
+    {
+      "member": "images/2410173.jpg",
+      "bytes": 62957,
+      "crc32": "22d05bdc",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2410173.jpg",
+      "sha256": "f6df27e9f862095f0746a855de7b8bbd5c7f83aabde8b88d2ba7c38284089e8c",
+      "image_id": "2410173"
+    },
+    {
+      "member": "images/2413746.jpg",
+      "bytes": 197000,
+      "crc32": "a960c23e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2413746.jpg",
+      "sha256": "a7f24f068e9bf0af65e202adf4a4d730c023ce701b3df7abf20913a210588b3b",
+      "image_id": "2413746"
+    },
+    {
+      "member": "images/2374512.jpg",
+      "bytes": 176871,
+      "crc32": "06e9fe3d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2374512.jpg",
+      "sha256": "8a69d3ae22254391710cd3947e6467d68e4c1386a930cd8b5b56484d34999a67",
+      "image_id": "2374512"
+    },
+    {
+      "member": "images/2412249.jpg",
+      "bytes": 180219,
+      "crc32": "3b9b72ba",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2412249.jpg",
+      "sha256": "7873b6be94c0a88278c716b05faf79b3250586077e0856e145d2ea4c29187668",
+      "image_id": "2412249"
+    },
+    {
+      "member": "images/2394625.jpg",
+      "bytes": 142462,
+      "crc32": "089e4fb5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2394625.jpg",
+      "sha256": "4bce7852b4f52b95d04a219e583b4f3d0f65e9a30c48ea5aa58b5ce65d1e00d3",
+      "image_id": "2394625"
+    },
+    {
+      "member": "images/2412066.jpg",
+      "bytes": 109972,
+      "crc32": "82119795",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2412066.jpg",
+      "sha256": "09ed7051cb9f154a5686fbb0e16031b19757e62dcc68b1037be82ca705843d98",
+      "image_id": "2412066"
+    },
+    {
+      "member": "images/2346143.jpg",
+      "bytes": 110892,
+      "crc32": "17a5dc0b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2346143.jpg",
+      "sha256": "622a782cfea72b575fb71c6118fd3d6d190376e9aa2e61cc9bb984436816d4da",
+      "image_id": "2346143"
+    },
+    {
+      "member": "images/2051.jpg",
+      "bytes": 55755,
+      "crc32": "615f8e18",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2051.jpg",
+      "sha256": "afeabebc7ce4507dd62425a5856914ddab0acdc571cecf391b3843c7a4657bff",
+      "image_id": "2051"
+    },
+    {
+      "member": "images/2323424.jpg",
+      "bytes": 121226,
+      "crc32": "62b4f819",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2323424.jpg",
+      "sha256": "0859497161fcb3091c0f3ef8d62a69d4821c93f52c966e47ccb7900da4783e2c",
+      "image_id": "2323424"
+    },
+    {
+      "member": "images/2404428.jpg",
+      "bytes": 110187,
+      "crc32": "bb69b665",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2404428.jpg",
+      "sha256": "4bc7da3151a374ca2bd4c998b18304700e0ffbc7a2336a0d4d7c9f59473a043f",
+      "image_id": "2404428"
+    },
+    {
+      "member": "images/1159258.jpg",
+      "bytes": 242028,
+      "crc32": "2d2b0829",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1159258.jpg",
+      "sha256": "27ef8470484b6b353eada80dca4e26d94620583d1ff12230705f7709dceb6222",
+      "image_id": "1159258"
+    },
+    {
+      "member": "images/2374722.jpg",
+      "bytes": 222104,
+      "crc32": "4d1a4c9e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2374722.jpg",
+      "sha256": "1afae6bfdbe192fe8e3d560b845fc289e5218e6178bea7947773ec926f06232d",
+      "image_id": "2374722"
+    },
+    {
+      "member": "images/1159861.jpg",
+      "bytes": 404157,
+      "crc32": "eb1f5808",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1159861.jpg",
+      "sha256": "fe4971a4835fe7b55447cf28eb507ae86d14d428eff52344711be35fe3d9fbcd",
+      "image_id": "1159861"
+    },
+    {
+      "member": "images/2365778.jpg",
+      "bytes": 63318,
+      "crc32": "f56be00f",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2365778.jpg",
+      "sha256": "d6f21d5dd18235b604af3ca8c592db690de17c96312f7e7f9547e716133124ca",
+      "image_id": "2365778"
+    },
+    {
+      "member": "images/2391758.jpg",
+      "bytes": 100077,
+      "crc32": "337b88cf",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2391758.jpg",
+      "sha256": "7c9c1d9c0ad09594a8f5a14317bdae4ba570f56082ad16ac020d3e7d8edaf0d5",
+      "image_id": "2391758"
+    },
+    {
+      "member": "images/2376331.jpg",
+      "bytes": 148704,
+      "crc32": "6c7261fe",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2376331.jpg",
+      "sha256": "2db425e1599eaef1c51150dd7f67ae5e4ea03b64ee016989a69220e25f0b3be0",
+      "image_id": "2376331"
+    },
+    {
+      "member": "images/2403570.jpg",
+      "bytes": 169195,
+      "crc32": "bff81267",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2403570.jpg",
+      "sha256": "06b3501272676b808e4b2d0320e7b017b8d5a55f4e27674d247e32b1991c67c0",
+      "image_id": "2403570"
+    },
+    {
+      "member": "images/2390459.jpg",
+      "bytes": 210078,
+      "crc32": "f804f485",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2390459.jpg",
+      "sha256": "61189e1f3d511fe05fff29f65a42a6a78ff7986422fb542212bb10db07d68895",
+      "image_id": "2390459"
+    },
+    {
+      "member": "images/2371511.jpg",
+      "bytes": 81398,
+      "crc32": "326aaf81",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2371511.jpg",
+      "sha256": "fc4683db1e4fcfe19a35ac289916ebca49960c8ff55ad26f53bb659bc1a4761b",
+      "image_id": "2371511"
+    },
+    {
+      "member": "images/2414210.jpg",
+      "bytes": 95461,
+      "crc32": "60e0084f",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2414210.jpg",
+      "sha256": "5ba311215a36dd553d52e36112cd1d926019a527da00fa8b38f5c5d633f2555f",
+      "image_id": "2414210"
+    },
+    {
+      "member": "images/2322095.jpg",
+      "bytes": 154011,
+      "crc32": "1e58cc78",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2322095.jpg",
+      "sha256": "23a8b223b47260d301ff5dcf6fc7488803c92d4034ddef51a3f43c67632a6af6",
+      "image_id": "2322095"
+    },
+    {
+      "member": "images/2375941.jpg",
+      "bytes": 187654,
+      "crc32": "b37be2e1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2375941.jpg",
+      "sha256": "7840e4164d9e1a2f93cf21746944f33c2c49115e093bf249365405169665362d",
+      "image_id": "2375941"
+    },
+    {
+      "member": "images/2942.jpg",
+      "bytes": 60460,
+      "crc32": "a978c216",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2942.jpg",
+      "sha256": "9ec3652f09c95e46d96a8f57e652e65699c21259fbffe35560c898dd4a417970",
+      "image_id": "2942"
+    },
+    {
+      "member": "images/2368881.jpg",
+      "bytes": 212823,
+      "crc32": "279fec33",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2368881.jpg",
+      "sha256": "fe1d0b577edbd682c1995529113de5d93b2b3f0308b61504cf2dd3ea7b038cf8",
+      "image_id": "2368881"
+    },
+    {
+      "member": "images/2338628.jpg",
+      "bytes": 98855,
+      "crc32": "2657ebe4",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2338628.jpg",
+      "sha256": "a7aab45bee677f234a35874c87623c31b65d85ceb0912f9fd84f38cc2ce14251",
+      "image_id": "2338628"
+    },
+    {
+      "member": "images/2408984.jpg",
+      "bytes": 232119,
+      "crc32": "d07645d5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2408984.jpg",
+      "sha256": "f9fe506e3f4b2b454086074fe401faa2864b084432a7bf83daf2eebe4708dc59",
+      "image_id": "2408984"
+    },
+    {
+      "member": "images/2386293.jpg",
+      "bytes": 67553,
+      "crc32": "7fb46685",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2386293.jpg",
+      "sha256": "e2e4a61ced81c325b39749b73fa16ce2049404005447a08e7c90e876ec9b0718",
+      "image_id": "2386293"
+    },
+    {
+      "member": "images/2347520.jpg",
+      "bytes": 115807,
+      "crc32": "23f4e368",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2347520.jpg",
+      "sha256": "2ebde22d022b626a80d6ce04f9f9bfd84cf1993c8907e63f8ba695258d2679e1",
+      "image_id": "2347520"
+    },
+    {
+      "member": "images/2400536.jpg",
+      "bytes": 105842,
+      "crc32": "9769ff9a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2400536.jpg",
+      "sha256": "8e29bafeacff59c0008d21a5ae71a300b4b2be9d37e9adcabf4f3de4571d5e4d",
+      "image_id": "2400536"
+    },
+    {
+      "member": "images/713044.jpg",
+      "bytes": 615353,
+      "crc32": "715a19c9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/713044.jpg",
+      "sha256": "b1b8d55c6f3bc2d9d76dce4aa864c7947237e319ded41c860daff8ee7f548a6b",
+      "image_id": "713044"
+    },
+    {
+      "member": "images/2402516.jpg",
+      "bytes": 128795,
+      "crc32": "e1225fa9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2402516.jpg",
+      "sha256": "6b4c13bb7ba4d58c66f7dd14c16bf6c07c6216ae741a42a488cc59910e8ce0f3",
+      "image_id": "2402516"
+    },
+    {
+      "member": "images/2381574.jpg",
+      "bytes": 129702,
+      "crc32": "29e791fe",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2381574.jpg",
+      "sha256": "d11a59471af606659ca595d1af9aa2d86180ea3a9e3bfc438900db457497e0a1",
+      "image_id": "2381574"
+    },
+    {
+      "member": "images/2315383.jpg",
+      "bytes": 98980,
+      "crc32": "d6af7fe9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2315383.jpg",
+      "sha256": "314874a24e7bd7b7016874f59991e7cfed05ff242ad1817d93e91a14323db202",
+      "image_id": "2315383"
+    },
+    {
+      "member": "images/2343656.jpg",
+      "bytes": 204726,
+      "crc32": "41e9bee9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2343656.jpg",
+      "sha256": "4c98466d338b8bdaf37ed66e623e3dd79cab7eff47c83aa58e82b05c5871cdc1",
+      "image_id": "2343656"
+    },
+    {
+      "member": "images/2384182.jpg",
+      "bytes": 122626,
+      "crc32": "57c90f98",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2384182.jpg",
+      "sha256": "c592ee17b6fa2b44b79542fc6ac45e8542a8942bb23856ba3ad62480804abaaa",
+      "image_id": "2384182"
+    },
+    {
+      "member": "images/2414135.jpg",
+      "bytes": 133306,
+      "crc32": "a018e538",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2414135.jpg",
+      "sha256": "a15107d8d49bffa41e9b9308ebc03a4d958215a2a9af6613388de2e751635247",
+      "image_id": "2414135"
+    },
+    {
+      "member": "images/2388933.jpg",
+      "bytes": 134106,
+      "crc32": "f0e70659",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2388933.jpg",
+      "sha256": "8aeef423046cc6357096f9fa2ce7c6d0df9e7a86fa1b2d234506cb7bd326be5e",
+      "image_id": "2388933"
+    },
+    {
+      "member": "images/2318561.jpg",
+      "bytes": 54392,
+      "crc32": "f3f74f62",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2318561.jpg",
+      "sha256": "0c6381d1f1a6b9547eba8c7b93d511a2351b262b6e77282d4d7197181d54f74c",
+      "image_id": "2318561"
+    },
+    {
+      "member": "images/2320905.jpg",
+      "bytes": 87674,
+      "crc32": "70fa57a9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2320905.jpg",
+      "sha256": "01a33cc66134ded3fc332a6f3097b238a545a51174a1560489fd6e665f42e4a4",
+      "image_id": "2320905"
+    },
+    {
+      "member": "images/2319540.jpg",
+      "bytes": 176729,
+      "crc32": "e3db1ce3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2319540.jpg",
+      "sha256": "8a6f63a06cf6bd00341485356f63ab532e436d1f67092d934555fa2805c021e6",
+      "image_id": "2319540"
+    },
+    {
+      "member": "images/2346509.jpg",
+      "bytes": 83689,
+      "crc32": "66f7d15e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2346509.jpg",
+      "sha256": "f60a39a533c77386841995c6414dc721ee8d3ca6ffe15a41cc154a33f82cb410",
+      "image_id": "2346509"
+    },
+    {
+      "member": "images/2330674.jpg",
+      "bytes": 140031,
+      "crc32": "ef301104",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2330674.jpg",
+      "sha256": "36a10f03148707d4015ff1f6ce1fe8add304cac2a4f4eea1e9b6ebcd8316186a",
+      "image_id": "2330674"
+    },
+    {
+      "member": "images/2410830.jpg",
+      "bytes": 78032,
+      "crc32": "aa6179ae",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2410830.jpg",
+      "sha256": "5e2a32c77f5b337c5eaafa54e563704702c8a20e361a5a1b36f2e6f96e86bba0",
+      "image_id": "2410830"
+    },
+    {
+      "member": "images/2386308.jpg",
+      "bytes": 124258,
+      "crc32": "f113e131",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2386308.jpg",
+      "sha256": "aa17c0815033b0f7ad00bab36b241a5469d7c3c0b71b83f56bbdbbf562947587",
+      "image_id": "2386308"
+    },
+    {
+      "member": "images/2413588.jpg",
+      "bytes": 110882,
+      "crc32": "3040ce49",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2413588.jpg",
+      "sha256": "8096a74b531c0a348074e4b769bc7af766e49062b995148927d410b46d05f5ca",
+      "image_id": "2413588"
+    },
+    {
+      "member": "images/2372873.jpg",
+      "bytes": 165959,
+      "crc32": "5a92f84d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2372873.jpg",
+      "sha256": "3a0d1ee86056a1f435c73c7a057298b41adfeb44817a59f0bf01839d2fc873b0",
+      "image_id": "2372873"
+    },
+    {
+      "member": "images/2371719.jpg",
+      "bytes": 108622,
+      "crc32": "6067c46b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2371719.jpg",
+      "sha256": "0dd7cd2e5b858c67ab618633df46316c2882163ab04ccc2e8c11a9bdb0bced65",
+      "image_id": "2371719"
+    },
+    {
+      "member": "images/2389875.jpg",
+      "bytes": 216321,
+      "crc32": "8b82d21a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2389875.jpg",
+      "sha256": "f333df23a6d1c6d85909c8420cdcbb7e15c2a94460834bdd764142d5181e3fb0",
+      "image_id": "2389875"
+    },
+    {
+      "member": "images/2398108.jpg",
+      "bytes": 101683,
+      "crc32": "3bea56f5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2398108.jpg",
+      "sha256": "251ff95c0b4907723fd10e848b9c8f846f638e572ae7c74129f580c4d8431c9a",
+      "image_id": "2398108"
+    },
+    {
+      "member": "images/2347849.jpg",
+      "bytes": 119687,
+      "crc32": "0cfc5052",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2347849.jpg",
+      "sha256": "208d256d99c2677fdd4b6e0d93eb8afeb285bd71d4dbbfaa89bf67a7f6054afe",
+      "image_id": "2347849"
+    },
+    {
+      "member": "images/2366471.jpg",
+      "bytes": 200511,
+      "crc32": "5aaf669d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2366471.jpg",
+      "sha256": "b4f25d3b67a80af130dfd357f225c8e1f90311c1ce432a1a048af5d7489b360f",
+      "image_id": "2366471"
+    },
+    {
+      "member": "images/2376309.jpg",
+      "bytes": 148889,
+      "crc32": "006e59a8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2376309.jpg",
+      "sha256": "bd8997b08671c2723959fea3e2706d3305c4133fc5292e8000983db886dc68b9",
+      "image_id": "2376309"
+    },
+    {
+      "member": "images/2369336.jpg",
+      "bytes": 127430,
+      "crc32": "54d369b9",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2369336.jpg",
+      "sha256": "ed895ebdda86c8db473b0252d670353a2cf89bf2fff72db2f1f817e0fe45c5b0",
+      "image_id": "2369336"
+    },
+    {
+      "member": "images/2324294.jpg",
+      "bytes": 41223,
+      "crc32": "2d3a7df8",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2324294.jpg",
+      "sha256": "f06ae0410ebf3de9194a3356427afc28670e68784d92d50d0671a9c069d2fbaa",
+      "image_id": "2324294"
+    },
+    {
+      "member": "images/2384376.jpg",
+      "bytes": 146028,
+      "crc32": "c9b13592",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2384376.jpg",
+      "sha256": "6dc98dfa21f8a3d6e16bdd3f3ca148ac3e7cc3e1686d2ebd8a9a55943884706f",
+      "image_id": "2384376"
+    },
+    {
+      "member": "images/2345897.jpg",
+      "bytes": 123588,
+      "crc32": "a298aba3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2345897.jpg",
+      "sha256": "ba7c573e39615437ddafff652f48e0da48ea084dde4dab95b786a98f4961c95b",
+      "image_id": "2345897"
+    },
+    {
+      "member": "images/2393941.jpg",
+      "bytes": 164014,
+      "crc32": "6ae991a6",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2393941.jpg",
+      "sha256": "0ed9f90c10aad264a0568e053fc9ed7ada8ef91d46ce4b2c1568a421823e1248",
+      "image_id": "2393941"
+    },
+    {
+      "member": "images/2362308.jpg",
+      "bytes": 141417,
+      "crc32": "64b3e0d4",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2362308.jpg",
+      "sha256": "0d1b3d2d9cbe334b25df80278eaf852d861a2ef3084b94586cdcfd3882f5f40e",
+      "image_id": "2362308"
+    },
+    {
+      "member": "images/2408718.jpg",
+      "bytes": 86487,
+      "crc32": "4ac77efe",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2408718.jpg",
+      "sha256": "00787504243517e6155b6f172d8235184831c94d3b506b9805638e41bd4e9fe6",
+      "image_id": "2408718"
+    },
+    {
+      "member": "images/2336380.jpg",
+      "bytes": 106933,
+      "crc32": "43c481ab",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2336380.jpg",
+      "sha256": "f3e2037ca541b8491b8f6e71ba91b3ce1f8516707831327b8b6320bd1b43f896",
+      "image_id": "2336380"
+    },
+    {
+      "member": "images/2397348.jpg",
+      "bytes": 121262,
+      "crc32": "87fca49b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2397348.jpg",
+      "sha256": "81dfe0a0d287e3368d1dc68a01e3fece0161ced0a720c770a9e5092cd60f31a3",
+      "image_id": "2397348"
+    },
+    {
+      "member": "images/2340858.jpg",
+      "bytes": 135252,
+      "crc32": "7ce31678",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2340858.jpg",
+      "sha256": "58fa1a420d241f1e935c357fb72ac3cb9c9766ab521f43300830f4db1e5104b0",
+      "image_id": "2340858"
+    },
+    {
+      "member": "images/2390512.jpg",
+      "bytes": 156596,
+      "crc32": "8496dd19",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2390512.jpg",
+      "sha256": "6a76cbf9dbcb6dc801cf96547d3ff046d964587a1a64a796231bee342b9ebfd7",
+      "image_id": "2390512"
+    },
+    {
+      "member": "images/2345741.jpg",
+      "bytes": 239075,
+      "crc32": "48f1fe32",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2345741.jpg",
+      "sha256": "8e27035aa5184d310e2b9424637dee295f7afac9f96d943e0cc66184b50f6203",
+      "image_id": "2345741"
+    },
+    {
+      "member": "images/2354726.jpg",
+      "bytes": 133452,
+      "crc32": "6cc39df2",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2354726.jpg",
+      "sha256": "03c6443dc9996ce0626c8e732e6c36e4d66b1d4cc7aba7fb2b6a45bbd2c01ab8",
+      "image_id": "2354726"
+    },
+    {
+      "member": "images/2393401.jpg",
+      "bytes": 166194,
+      "crc32": "6661df71",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2393401.jpg",
+      "sha256": "0357b6c626955d69ed21f5582d1bde52f0414c2d642782109caa76e0a7667075",
+      "image_id": "2393401"
+    },
+    {
+      "member": "images/2324146.jpg",
+      "bytes": 172363,
+      "crc32": "4176a707",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2324146.jpg",
+      "sha256": "b46ffa1c85f8c63b0c3234730b9b106d285c9703949c019d74067709c6928953",
+      "image_id": "2324146"
+    },
+    {
+      "member": "images/2348841.jpg",
+      "bytes": 134935,
+      "crc32": "269e2d66",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2348841.jpg",
+      "sha256": "337558983a01947afd1b204e238293e4cc2384b54edca6981479a246cbd58a9b",
+      "image_id": "2348841"
+    },
+    {
+      "member": "images/2409111.jpg",
+      "bytes": 76871,
+      "crc32": "a7c27e52",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2409111.jpg",
+      "sha256": "52bd811edfe80ede225b0a30468c2fdab3cb4611b67c78365be15cc872652634",
+      "image_id": "2409111"
+    },
+    {
+      "member": "images/2380712.jpg",
+      "bytes": 204580,
+      "crc32": "6b8ab45b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2380712.jpg",
+      "sha256": "e5f6209fd48e452c9c74832af0f1d418610b026a2f86eff69dba86275d54d783",
+      "image_id": "2380712"
+    },
+    {
+      "member": "images/2345081.jpg",
+      "bytes": 84657,
+      "crc32": "e7ec81ee",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2345081.jpg",
+      "sha256": "be6f13b89dc6f6d9f7de71d5c15a345c42ec54f6bc05383462f2a88b324eb93f",
+      "image_id": "2345081"
+    },
+    {
+      "member": "images/2327071.jpg",
+      "bytes": 69770,
+      "crc32": "688787b2",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2327071.jpg",
+      "sha256": "8ed446bb5ff5fcd5ce1a4904520d7d1522d21094c84b69be01c3d5454cb8dc29",
+      "image_id": "2327071"
+    },
+    {
+      "member": "images/2334488.jpg",
+      "bytes": 123632,
+      "crc32": "dd07f84a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2334488.jpg",
+      "sha256": "86afaffd052812b91d2100d1ec690d987e26c5696eb891b996964c8c1c8bd147",
+      "image_id": "2334488"
+    },
+    {
+      "member": "images/2324132.jpg",
+      "bytes": 132677,
+      "crc32": "fbe4f782",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2324132.jpg",
+      "sha256": "ee9e9c557eb351942423a3edbed3a65944b6d126f2d22992e60a57f6a5b707b3",
+      "image_id": "2324132"
+    },
+    {
+      "member": "images/2390896.jpg",
+      "bytes": 191014,
+      "crc32": "e6b876ba",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2390896.jpg",
+      "sha256": "e6b41e2757f4464093799fa48bbad28b38a3da4ae0cb4cfb7bae94baf4103fd4",
+      "image_id": "2390896"
+    },
+    {
+      "member": "images/2335999.jpg",
+      "bytes": 159928,
+      "crc32": "f26a804e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2335999.jpg",
+      "sha256": "9d2d72ada3624f9c30124488261021688ca71e20cea3db41c7d1cc5b3341b89e",
+      "image_id": "2335999"
+    },
+    {
+      "member": "images/214.jpg",
+      "bytes": 65297,
+      "crc32": "7ca446c1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/214.jpg",
+      "sha256": "a019233da52448660aa3ede73fa468cc3fb0c453d44041ec93ab9be8c8dc81c4",
+      "image_id": "214"
+    },
+    {
+      "member": "images/2322049.jpg",
+      "bytes": 120291,
+      "crc32": "a88d4ac5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2322049.jpg",
+      "sha256": "9ff3513c9e3e1f0ee29994b3e84044b31a2c66d945f67a98dbd964cff0f10727",
+      "image_id": "2322049"
+    },
+    {
+      "member": "images/2319494.jpg",
+      "bytes": 139209,
+      "crc32": "b6c35bb3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2319494.jpg",
+      "sha256": "6d753dacf09f4286348d13f5cdc1bea719f19f1bdaecee9cf270ea6bdee65a0d",
+      "image_id": "2319494"
+    },
+    {
+      "member": "images/2400175.jpg",
+      "bytes": 109189,
+      "crc32": "88d241d3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2400175.jpg",
+      "sha256": "b995f00377ff4c6dd382d5af1ad3627c3bc578399401aed7ddb013c6ceec4ec5",
+      "image_id": "2400175"
+    },
+    {
+      "member": "images/2369768.jpg",
+      "bytes": 113839,
+      "crc32": "30022e8c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2369768.jpg",
+      "sha256": "d2770ad378ce7d5de3c658b574afcea2f1c8a07d10f8aba4077a583d7c127793",
+      "image_id": "2369768"
+    },
+    {
+      "member": "images/2323010.jpg",
+      "bytes": 84898,
+      "crc32": "22cb765b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2323010.jpg",
+      "sha256": "88a945d10381eaf00b76c6aa8a94093aebdf4ac9697e4e9141595fca17fa0460",
+      "image_id": "2323010"
+    },
+    {
+      "member": "images/2355973.jpg",
+      "bytes": 83143,
+      "crc32": "dc383386",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2355973.jpg",
+      "sha256": "18814d36bd1b8a887eb319611ba426bb75167f5e355552de79afdd83f3a15368",
+      "image_id": "2355973"
+    },
+    {
+      "member": "images/2374402.jpg",
+      "bytes": 154015,
+      "crc32": "3066731e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2374402.jpg",
+      "sha256": "3c32f0ca78c968e3cdc2965c54de719c01324c41a20b3f673956cd0d33eda7ba",
+      "image_id": "2374402"
+    },
+    {
+      "member": "images/2338738.jpg",
+      "bytes": 135284,
+      "crc32": "b1441f75",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2338738.jpg",
+      "sha256": "ed43bc45e96445674ff32d9d57fa70bd3e7fbc2a4897b4117d751fc432cbd00a",
+      "image_id": "2338738"
+    },
+    {
+      "member": "images/150374.jpg",
+      "bytes": 481734,
+      "crc32": "9ab2663a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/150374.jpg",
+      "sha256": "a90a544547226734e9590974a988df9c711f174aa38ab4496e45f421ae930b24",
+      "image_id": "150374"
+    },
+    {
+      "member": "images/2319119.jpg",
+      "bytes": 174748,
+      "crc32": "2610324d",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2319119.jpg",
+      "sha256": "73d34928d5858b8e36f2213848049a2209425915d1d4578dc7316891a3f925ef",
+      "image_id": "2319119"
+    },
+    {
+      "member": "images/2372833.jpg",
+      "bytes": 80737,
+      "crc32": "ac90fa71",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2372833.jpg",
+      "sha256": "595334b1f82db94b6a2da2d1ae7fe3071295b3f95ff9995b6fd2358b2bfef6d2",
+      "image_id": "2372833"
+    },
+    {
+      "member": "images/498234.jpg",
+      "bytes": 384699,
+      "crc32": "8e1c3d70",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/498234.jpg",
+      "sha256": "c4e6078e7f4993251651533ae286fd9b0e5d8a472012367d545e206bae48e2b8",
+      "image_id": "498234"
+    },
+    {
+      "member": "images/2317656.jpg",
+      "bytes": 90947,
+      "crc32": "1ae36116",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2317656.jpg",
+      "sha256": "81023dc6875614ba188573dbee5bf74fd12aa8333f6371835cdbfcdbae43a07a",
+      "image_id": "2317656"
+    },
+    {
+      "member": "images/2391104.jpg",
+      "bytes": 88744,
+      "crc32": "d77a78b2",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2391104.jpg",
+      "sha256": "8038b581a3fdc9fa98e120b7134454ced7510f8994ec60d0d6bcf497fc9ad034",
+      "image_id": "2391104"
+    },
+    {
+      "member": "images/2381312.jpg",
+      "bytes": 158739,
+      "crc32": "37f81ec6",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2381312.jpg",
+      "sha256": "3a7809825ddde596626f67e35030443078d873775170b45459974d4daf3d0655",
+      "image_id": "2381312"
+    },
+    {
+      "member": "images/2406659.jpg",
+      "bytes": 127063,
+      "crc32": "65e055ec",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2406659.jpg",
+      "sha256": "6eefaece1b97d98d7d9d93c67861d84626a5bf37c48c514393cb76b7b5bcc4c2",
+      "image_id": "2406659"
+    },
+    {
+      "member": "images/2405383.jpg",
+      "bytes": 118068,
+      "crc32": "d6d6dcc7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2405383.jpg",
+      "sha256": "9c71efa358ec048d1a484f9f4e2de639ba0b0aebd8a8a69f4d8de9f2eeef9b3a",
+      "image_id": "2405383"
+    },
+    {
+      "member": "images/2400084.jpg",
+      "bytes": 120203,
+      "crc32": "18c7ff4c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2400084.jpg",
+      "sha256": "e91a9b752796bfb103d5eb924cfe59f456c1c3f10ddb23138482ca7e4390ccdb",
+      "image_id": "2400084"
+    },
+    {
+      "member": "images/2354461.jpg",
+      "bytes": 79158,
+      "crc32": "6aba680e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2354461.jpg",
+      "sha256": "e8e4a59794b9c419d1b0fbe4cd5782843b9890a80df4db07db1e13aa58923513",
+      "image_id": "2354461"
+    },
+    {
+      "member": "images/2370684.jpg",
+      "bytes": 95978,
+      "crc32": "5125b746",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2370684.jpg",
+      "sha256": "5a862271d7a78d6f1c18ea5b3e5f31e3421f935667c5172c5096d9b17e4df72e",
+      "image_id": "2370684"
+    },
+    {
+      "member": "images/2321680.jpg",
+      "bytes": 119428,
+      "crc32": "78fe96c7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2321680.jpg",
+      "sha256": "8838aa1f62a0629acdc214c8bbc704b99e46ca6f0882254a68be9ebcc34275f9",
+      "image_id": "2321680"
+    },
+    {
+      "member": "images/2363794.jpg",
+      "bytes": 88349,
+      "crc32": "772f2eb1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2363794.jpg",
+      "sha256": "d9c783f977924acf77c5dcdb34db6a3a78e43844092dd4ee35d2fa1c6271c137",
+      "image_id": "2363794"
+    },
+    {
+      "member": "images/2335117.jpg",
+      "bytes": 83037,
+      "crc32": "18929d1e",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2335117.jpg",
+      "sha256": "58ba7a41ac33371b4e7eddba770112f4d7fc722602b9af5400e4ebf2fb9f898c",
+      "image_id": "2335117"
+    },
+    {
+      "member": "images/2391318.jpg",
+      "bytes": 216538,
+      "crc32": "2a712836",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2391318.jpg",
+      "sha256": "ad59c3f52dabd7149e703c77e0f14c0ad389aad9bd43c7da728621db08baf455",
+      "image_id": "2391318"
+    },
+    {
+      "member": "images/2381239.jpg",
+      "bytes": 130228,
+      "crc32": "243ad110",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2381239.jpg",
+      "sha256": "ec9c35c7815f37f86de10edf8ab76a2fef6d19923e0bbe7e6df554e9f0e66586",
+      "image_id": "2381239"
+    },
+    {
+      "member": "images/2341072.jpg",
+      "bytes": 86932,
+      "crc32": "a58f6a90",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2341072.jpg",
+      "sha256": "c655c5a907b00270d9ab97ed6a4891fa5412afef0da2d8bc5abc7a638f673860",
+      "image_id": "2341072"
+    },
+    {
+      "member": "images/2361328.jpg",
+      "bytes": 136309,
+      "crc32": "0b89e3e1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2361328.jpg",
+      "sha256": "13b0c9978dffb98e82542d5b1f4ef20b1112e89f477422b5883bc48bc94ca0bd",
+      "image_id": "2361328"
+    },
+    {
+      "member": "images/2409525.jpg",
+      "bytes": 176329,
+      "crc32": "dd4d7d48",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2409525.jpg",
+      "sha256": "d57147f11d60b1666d00a896abc6454cb1c26216a2218559bb47b1bc8aeca3f6",
+      "image_id": "2409525"
+    },
+    {
+      "member": "images/2370567.jpg",
+      "bytes": 244819,
+      "crc32": "e64e888a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2370567.jpg",
+      "sha256": "3e4f98c573c9f002a3d7f346c1440ae16071b909662537b65c07910b568f3670",
+      "image_id": "2370567"
+    },
+    {
+      "member": "images/2328825.jpg",
+      "bytes": 129464,
+      "crc32": "47aaf8ff",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2328825.jpg",
+      "sha256": "9df0c4fa25868b0db529d7de7c89f07eee65b5a126b3f8bf3caa0925ffedd0c7",
+      "image_id": "2328825"
+    },
+    {
+      "member": "images/2327055.jpg",
+      "bytes": 202266,
+      "crc32": "bf2a8a43",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2327055.jpg",
+      "sha256": "b1617ba1c50fa0c0d362c5de8850b489a240445581bfcff73b37a9bc1be25167",
+      "image_id": "2327055"
+    },
+    {
+      "member": "images/2356494.jpg",
+      "bytes": 93396,
+      "crc32": "fa60acb7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2356494.jpg",
+      "sha256": "b7feeb7329ee550974bdbc4b49b7ba691f0b8747fc2b5ad8c3549469cc7bd233",
+      "image_id": "2356494"
+    },
+    {
+      "member": "images/2321280.jpg",
+      "bytes": 104501,
+      "crc32": "307591a3",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2321280.jpg",
+      "sha256": "21b008ba062a57f41881ae6b5aa31cd10a51b7aa2ff425a6a5c5c680cf2a5c28",
+      "image_id": "2321280"
+    },
+    {
+      "member": "images/2394076.jpg",
+      "bytes": 100012,
+      "crc32": "60999e75",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2394076.jpg",
+      "sha256": "a8a2c9f30df47d8b80650abefb9bb306f44321e382c8fabbe854d7040c1813e3",
+      "image_id": "2394076"
+    },
+    {
+      "member": "images/2370590.jpg",
+      "bytes": 147309,
+      "crc32": "590a335a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2370590.jpg",
+      "sha256": "114df7c4bd82b76dbbf2c15b91ad4aa6d59f9ca3c8341ed5d9f77eff0e6a36a0",
+      "image_id": "2370590"
+    },
+    {
+      "member": "images/2406035.jpg",
+      "bytes": 99914,
+      "crc32": "aa7f53c1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2406035.jpg",
+      "sha256": "d992dd31cd77b30989d838f2621abf2c9b334a04ab13274d2d5e90f49ad99c78",
+      "image_id": "2406035"
+    },
+    {
+      "member": "images/2317835.jpg",
+      "bytes": 100874,
+      "crc32": "2b3d8b17",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2317835.jpg",
+      "sha256": "b96eb14ee8af1888005fb00f7e0bbe4e15c019f5bd4f3bb6ddb661418a0737d1",
+      "image_id": "2317835"
+    },
+    {
+      "member": "images/2336294.jpg",
+      "bytes": 155924,
+      "crc32": "8c9d41cf",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2336294.jpg",
+      "sha256": "593fb71042ede6e3884ac0ccf42a77adfe6fd63954bd177ecc9361684e31721b",
+      "image_id": "2336294"
+    },
+    {
+      "member": "images/2350152.jpg",
+      "bytes": 67345,
+      "crc32": "e5b5dea5",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2350152.jpg",
+      "sha256": "d80af6b2e0001a05db659daf5760b9daa946d84b16f50e7dd028fe5997fb1ddc",
+      "image_id": "2350152"
+    },
+    {
+      "member": "images/2343302.jpg",
+      "bytes": 69717,
+      "crc32": "88410aa4",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2343302.jpg",
+      "sha256": "f79162697acb23976435833a65fa8cf71d26e29c64e430aea53a55d6d3cdb4b2",
+      "image_id": "2343302"
+    },
+    {
+      "member": "images/2376358.jpg",
+      "bytes": 185076,
+      "crc32": "0001e8ed",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2376358.jpg",
+      "sha256": "3ac5f560c39728c3da4bc2b166801ce66679351e5f3da535e9cdfec84638516e",
+      "image_id": "2376358"
+    },
+    {
+      "member": "images/2354406.jpg",
+      "bytes": 116458,
+      "crc32": "d93619e7",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2354406.jpg",
+      "sha256": "9b43c3891260f695568a73bc12255a120757288b0ea05a196ecdd0b64e058d14",
+      "image_id": "2354406"
+    },
+    {
+      "member": "images/2366725.jpg",
+      "bytes": 188615,
+      "crc32": "6afc57ec",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2366725.jpg",
+      "sha256": "23fcc23269eb4b9575ed08d8aad3d70ce22a05adfa9b64868631278e73c7e64b",
+      "image_id": "2366725"
+    },
+    {
+      "member": "images/2348453.jpg",
+      "bytes": 195254,
+      "crc32": "6a716dcb",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2348453.jpg",
+      "sha256": "3d397cf17b236ff9f308cfe050cfd7d87de0f2e3b627842357f6eaffd19ad303",
+      "image_id": "2348453"
+    },
+    {
+      "member": "images/2332666.jpg",
+      "bytes": 118967,
+      "crc32": "44e35ca2",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2332666.jpg",
+      "sha256": "93a15955ce7c382448044cefa76376a804bae90e52892b6da8bb05d8e48ccf51",
+      "image_id": "2332666"
+    },
+    {
+      "member": "images/2859.jpg",
+      "bytes": 88441,
+      "crc32": "2bb7a4a2",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2859.jpg",
+      "sha256": "8a3684c3ffca8ba6f8160290fe1c8664681d91d2b560e92de57a1ab976979a13",
+      "image_id": "2859"
+    },
+    {
+      "member": "images/2400235.jpg",
+      "bytes": 147954,
+      "crc32": "8a681826",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2400235.jpg",
+      "sha256": "b180a890def5123fcf5025b05f228302c8986f23a49ad0970804ac393be0d6ef",
+      "image_id": "2400235"
+    },
+    {
+      "member": "images/347.jpg",
+      "bytes": 62955,
+      "crc32": "e94e703a",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/347.jpg",
+      "sha256": "de45a3815f4f5ac01d61adb1bf3617985debe4cc0ff08f918fef1eaaf755dc32",
+      "image_id": "347"
+    },
+    {
+      "member": "images/2335922.jpg",
+      "bytes": 36814,
+      "crc32": "2d064428",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2335922.jpg",
+      "sha256": "9c120921beb1c7b8f6d0ffb0557fa03a6e030b107a566211fdce321b9ea2864e",
+      "image_id": "2335922"
+    },
+    {
+      "member": "images/2388740.jpg",
+      "bytes": 80301,
+      "crc32": "ea037f59",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2388740.jpg",
+      "sha256": "c4dc61717ebd8fbdcd41f2ce80fb5817be2dc0c95aa1d8efe0332733ceaf1c1f",
+      "image_id": "2388740"
+    },
+    {
+      "member": "images/2396455.jpg",
+      "bytes": 107920,
+      "crc32": "924e4b81",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2396455.jpg",
+      "sha256": "370334d5528b8b6c003624bde4339c204d8cf9a378ea9673a90aa01a65099bca",
+      "image_id": "2396455"
+    },
+    {
+      "member": "images/4548.jpg",
+      "bytes": 104347,
+      "crc32": "ce47f527",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/4548.jpg",
+      "sha256": "1cd2c73341abba76f0e400182fd015235f5fbb457a0682ac85601f0c076b8540",
+      "image_id": "4548"
+    },
+    {
+      "member": "images/2398946.jpg",
+      "bytes": 105216,
+      "crc32": "5c7e4518",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2398946.jpg",
+      "sha256": "7a5683076d21c5dd3ccbdbe3a4e4ae89f99b7b6f5b5a30a3a0fba0267be91704",
+      "image_id": "2398946"
+    },
+    {
+      "member": "images/1159845.jpg",
+      "bytes": 262177,
+      "crc32": "99c1d434",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/1159845.jpg",
+      "sha256": "ab121b9493b7dde8b838e37a3672f8541d54debb5d0b5cfd2c6f6024a50a4612",
+      "image_id": "1159845"
+    },
+    {
+      "member": "images/2370009.jpg",
+      "bytes": 47492,
+      "crc32": "47f03842",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2370009.jpg",
+      "sha256": "e5e4dfdc5b5de529a7c3890831dbb289fc379dbdda49865a83f2fdd59cd572a6",
+      "image_id": "2370009"
+    },
+    {
+      "member": "images/2405899.jpg",
+      "bytes": 136614,
+      "crc32": "0796018b",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2405899.jpg",
+      "sha256": "db98207acdae3a3db610c4bfa62b3bc12157a55ed04b3d165b070771e94477ed",
+      "image_id": "2405899"
+    },
+    {
+      "member": "images/2338336.jpg",
+      "bytes": 100225,
+      "crc32": "8a06ac7c",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2338336.jpg",
+      "sha256": "4295b2319f1026f83ef42e26ee291ad625cfc122b920ebe48216d7028175f67e",
+      "image_id": "2338336"
+    },
+    {
+      "member": "images/2367061.jpg",
+      "bytes": 155906,
+      "crc32": "0e7c6981",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2367061.jpg",
+      "sha256": "6b5e0464ed77ebef404ef1c36b07d002f78cb641a7dda75de5811080ac291306",
+      "image_id": "2367061"
+    },
+    {
+      "member": "images/2325861.jpg",
+      "bytes": 121361,
+      "crc32": "fa966d44",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2325861.jpg",
+      "sha256": "621eebf2ed3400976254a4ce4985bc7d2434a2cd9982e35d3b0e2c645d62a7ca",
+      "image_id": "2325861"
+    },
+    {
+      "member": "images/2399777.jpg",
+      "bytes": 19080,
+      "crc32": "8b64d5c1",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2399777.jpg",
+      "sha256": "da82b64740992fa7bbd9bb29f98827b369a16141d42099b816facef82cbbf96b",
+      "image_id": "2399777"
+    },
+    {
+      "member": "images/2358552.jpg",
+      "bytes": 128446,
+      "crc32": "fa80e262",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2358552.jpg",
+      "sha256": "e1197d0165a523e19954fcd230f3b65d561b65dae347bfbb45aeca682c66293b",
+      "image_id": "2358552"
+    },
+    {
+      "member": "images/2316597.jpg",
+      "bytes": 115886,
+      "crc32": "b2e29374",
+      "reused": false,
+      "path": "/home/MAA/reports/independent_multibench_20261022/gqa/data/images/2316597.jpg",
+      "sha256": "230957bde9cde10d718100e56b72835e342ba34097b5ff8b0f266e638ace0c0f",
+      "image_id": "2316597"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "status": "executing",
+  "proposal": "MAA_Token修复与收益控制_实施方案.md",
+  "seed": 42,
+  "base_model_path": "/home/MAA/models/llava-v1.6-mistral-7b",
+  "paired_dataset_path": "/home/MAA/data/maa-datasets",
+  "preserve_existing_run": "/root/autodl-tmp/maa_full_4090/runs/seed42",
+  "new_output_root": "/root/autodl-tmp/maa_answer_utility_repair",
+  "require_separate_training_manifest": true,
+  "require_group_split_and_overlap_audit": true,
+  "qa_annotations_available": false,
+  "vision_feature": {
+    "layer": -2,
+    "exclude_cls": true,
+    "single_view_tokens": 576,
+    "input_dim": 1024,
+    "projected_dim": 4096,
+    "synchronize_clean_degraded_views": true,
+    "inference_layout": "original_llava_anyres_merge_unchanged"
+  },
+  "refiner": {
+    "hidden_dim": 256,
+    "blocks": 2,
+    "heads": 8,
+    "zero_init_output": true
+  },
+  "phase_a": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "scheduler": "cosine",
+    "initial_epochs": 1,
+    "smoke_batch_size": 8,
+    "effective_batch_size": 32,
+    "precision": "bf16",
+    "grad_clip": 1.0,
+    "loss_weights": {
+      "projected_reconstruction": 1.0,
+      "preservation": 0.1,
+      "damage_prediction": 0.1
+    },
+    "freeze_refiner_before_utility_labels": true
+  },
+  "actions": [
+    {
+      "id": 0,
+      "fraction": 0.0,
+      "strength": 0.0
+    },
+    {
+      "id": 1,
+      "fraction": 1.0,
+      "strength": 0.25
+    },
+    {
+      "id": 2,
+      "fraction": 1.0,
+      "strength": 0.5
+    },
+    {
+      "id": 3,
+      "fraction": 1.0,
+      "strength": 1.0
+    },
+    {
+      "id": 4,
+      "fraction": 0.25,
+      "strength": 0.5
+    },
+    {
+      "id": 5,
+      "fraction": 0.25,
+      "strength": 1.0
+    },
+    {
+      "id": 6,
+      "fraction": 0.5,
+      "strength": 0.5
+    },
+    {
+      "id": 7,
+      "fraction": 0.5,
+      "strength": 1.0
+    }
+  ],
+  "controller": {
+    "hidden_dim": 256,
+    "text_encoder_blocks": 1,
+    "frozen_shared_llm_word_embeddings": true,
+    "labels": "actual_answer_rescue_harm_unchanged",
+    "initial_harm_penalty": 2.0,
+    "phase_b_learning_rate": 0.0003,
+    "phase_b_batch_size": 64,
+    "phase_b_max_epochs": 20,
+    "select_checkpoint_on_development_set": true,
+    "dev_early_stopping_patience": 5,
+    "harm_penalty_development_grid": [
+      1,
+      2,
+      4
+    ],
+    "calibration_must_follow_controller_freeze": true
+  },
+  "decoding": {
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 32
+  },
+  "rbench_new_controlled_protocol": {
+    "temperature": 0,
+    "do_sample": false,
+    "max_new_tokens": 1024,
+    "rerun_all_baselines_with_same_protocol": true,
+    "legacy_temperature_0_2_scores_for_reference_only": true,
+    "do_not_claim_calibration_bound_after_protocol_change_without_recalibration": true
+  },
+  "calibration": {
+    "protocol": "fixed_policy_CP_Bonferroni",
+    "family_alpha": 0.05,
+    "conditional_harm_budget": 0.02,
+    "thresholds": [
+      0.0,
+      0.025,
+      0.05,
+      0.075,
+      0.1,
+      0.125,
+      0.15,
+      0.175,
+      0.2,
+      0.225,
+      0.25,
+      0.275,
+      0.3,
+      0.325,
+      0.35,
+      0.375,
+      0.4,
+      0.425,
+      0.45,
+      0.475,
+      0.5
+    ],
+    "one_question_one_corruption_per_independent_calibration_image": true,
+    "fallback_if_no_policy_passes": "identity",
+    "claim_ood_guarantee": false,
+    "small_pilot_not_required_to_certify_2_percent": true,
+    "formal_joint_seed_family_size": 63,
+    "formal_joint_family_alpha_per_policy": 0.0007936507936507937,
+    "formal_zero_harm_minimum_baseline_correct_cases_for_budget": 354
+  },
+  "resource_limits": {
+    "feature_cache_max_GiB": 12,
+    "new_dataset_download_budget_GiB": 25,
+    "minimum_remaining_free_GiB": 15,
+    "load_llm_in_phase_a": false,
+    "backpropagate_through_llm_in_phase_b": false,
+    "paid_judge_api": false,
+    "delete_existing_assets": false
+  },
+  "publication_experiments": {
+    "training_seeds": [
+      42,
+      43,
+      44
+    ],
+    "primary_qa_source": "GQA balanced train with independent image-group development and calibration",
+    "additional_task": "TextVQA with official scoring",
+    "rbench_use": "locked_final_test_only",
+    "bootstrap_unit": "reference_image_group",
+    "require_go_no_go_before_full_scale": true
+  },
+  "plan_version": "1.0",
+  "source_design": "MAA_SCI选题评估与可实现方案.md",
+  "user_approval_received": true,
+  "execution_mode": "prototype_then_scientific_gates_then_scale",
+  "plan_only": false,
+  "environment": {
+    "new_environment_required": true,
+    "preserve_existing_environments": true,
+    "target_gpu": "RTX 4090 D 24GB",
+    "feature_parity_rtol": 0.001,
+    "feature_parity_atol": 0.0001
+  },
+  "feature_labels": {
+    "relative_projected_error_epsilon": 1e-06,
+    "training_quantile_sample_pairs_max": 512,
+    "global_training_low_quantile": 0.2,
+    "global_training_high_quantile": 0.8,
+    "clean_identity_target": 0.0
+  },
+  "data_splits": {
+    "group_by": "reference_image_and_detected_near_duplicates",
+    "paired_ratios": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "prototype_refiner_groups": {
+      "train": 1800,
+      "dev": 100,
+      "feature_test": 100
+    },
+    "prototype_qa_groups": {
+      "train": 600,
+      "dev": 200,
+      "calibration": 200,
+      "pilot_test": 200
+    },
+    "prototype_qa_questions_per_group": {
+      "train": 2,
+      "dev": 1,
+      "calibration": 1,
+      "pilot_test": 1
+    },
+    "prototype_qa_conditions_per_question": {
+      "train": 2,
+      "dev": 2,
+      "calibration": 1,
+      "pilot_test": 3
+    },
+    "formal_qa_groups_per_seed": {
+      "train": 3000,
+      "dev": 500,
+      "calibration": 2000
+    },
+    "formal_calibration_disjoint_from_pilot_calibration": true
+  },
+  "generation_budgets": {
+    "prototype_initial_candidate_answers_max": 28800,
+    "prototype_total_generations_max": 50000,
+    "formal_label_generations_max_per_refiner_seed": 120000,
+    "benchmark_conditions": 100,
+    "benchmark_included_in_cached_labels": true
+  },
+  "stages": [
+    {
+      "id": "R0",
+      "status": "not_started"
+    },
+    {
+      "id": "R1",
+      "status": "not_started"
+    },
+    {
+      "id": "R2",
+      "status": "not_started"
+    },
+    {
+      "id": "R3",
+      "status": "not_started"
+    },
+    {
+      "id": "R4",
+      "status": "not_started"
+    },
+    {
+      "id": "R5",
+      "status": "not_started"
+    },
+    {
+      "id": "R6",
+      "status": "not_started"
+    },
+    {
+      "id": "R7",
+      "status": "not_started"
+    },
+    {
+      "id": "R8",
+      "status": "not_started"
+    },
+    {
+      "id": "R9",
+      "status": "not_started"
+    }
+  ],
+  "workflow": {
+    "routine_technical_repairs_within_scope": true,
+    "prototype_gate_failure": "report_and_do_not_expand_training",
+    "insufficient_pilot_calibration": "report_bound_and_validate_fallback_not_method_failure",
+    "all_stages_require_user_plan_review_first": true,
+    "new_experiments_started": true
+  },
+  "paths": {
+    "reports": "/home/MAA/reports/maa_token_repair/20261017T091504Z_prototype_s42",
+    "logs": "/home/MAA/logs/maa_token_repair/20261017T091504Z_prototype_s42",
+    "storage": "/root/autodl-tmp/maa_answer_utility_repair",
+    "create_at_execution_only": false
+  },
+  "approval_utc": "2026-10-17T09:15:04.249929+00:00",
+  "approval_text": "按着这个方案开始一步步执行吧，记住我的最终目标是能发SCI论文",
+  "run_id": "20261017T091504Z_prototype_s42"
+}
