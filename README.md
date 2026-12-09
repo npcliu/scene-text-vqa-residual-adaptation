@@ -25,5 +25,3 @@ Download [JEI_Reproducibility.zip](https://github.com/npcliu/scene-text-vqa-resi
     python audit_scores.py
 
 The audit uses the saved model answers for the 2,789 registered evaluation conditions and writes AUDIT_RESULT.json. The training and inference snapshots refer to paths from the original execution environment, which need to be configured for a new host. The recorded revisions and hashes identify the original external inputs.
-
-For questions about the materials, contact Jia Li at lijiazmx@dlust.edu.cn.
